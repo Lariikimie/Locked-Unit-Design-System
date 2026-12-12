@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-lt-installed="true"><head>
+<html lang="pt-BR"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Locked Unit — Pingado Studios | Portal &amp; Design System</title>
   <meta name="description" content="Portal oficial de Locked Unit: jogo de Escape Room Horror em 1ª pessoa desenvolvido pela Pingado Studios no Senac Santo Amaro. Conheça o Design System, Mídia Kit e documentos de produção.">
   <link rel="icon" type="image/png" href="assets/img/logo-pingado.png">
   <link rel="stylesheet" href="assets/css/style.css">
-<style></style><style></style></head>
-<body>
+</head>
+<body data-page-id="index">
 
   <!-- CABEÇALHO & NAVEGAÇÃO -->
   <header class="site-header">
@@ -16,27 +16,36 @@
         <img src="assets/img/logo-pingado.png" alt="Logo Pingado Studios" class="brand-logo-img">
         <div class="brand-text-wrap">
           <span class="brand-name">Pingado Studios</span>
-          <span class="brand-sub">Locked Unit Portal</span>
+          <span class="brand-sub" data-i18n="nav.brandSub">Locked Unit Portal</span>
         </div>
       </a>
 
-      <!-- Botão Hambúrguer Mobile -->
-      <button class="nav-toggle-btn" aria-label="Abrir Menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <div class="header-right-actions">
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link active" data-i18n="nav.home">Início</a></li>
+            <li><a href="locked-unit.html" class="nav-link" data-i18n="nav.game">O Jogo</a></li>
+            <li><a href="design-system.html" class="nav-link" data-i18n="nav.ds">Design System</a></li>
+            <li><a href="press-kit.html" class="nav-link" data-i18n="nav.press">Press Kit</a></li>
+            <li><a href="sobre.html" class="nav-link" data-i18n="nav.about">Sobre</a></li>
+            <li><a href="admin/" class="nav-admin-btn" data-i18n-html="nav.admin"><span>⚙</span> Admin CMS</a></li>
+          </ul>
+        </nav>
 
-      <nav>
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link active">Início</a></li>
-          <li><a href="locked-unit.html" class="nav-link">O Jogo</a></li>
-          <li><a href="design-system.html" class="nav-link">Design System</a></li>
-          <li><a href="press-kit.html" class="nav-link">Press Kit</a></li>
-          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
-          <li><a href="admin/" class="nav-admin-btn"><span>⚙</span> Admin CMS</a></li>
-        </ul>
-      </nav>
+        <!-- Seletor de Idioma -->
+        <div class="lang-switcher" role="group" aria-label="Selecionar idioma / Language selector">
+          <button type="button" class="lang-btn active" data-set-lang="pt" aria-pressed="true">PT</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- Botão Hambúrguer Mobile -->
+        <button class="nav-toggle-btn" aria-label="Abrir Menu" data-i18n-aria="nav.openMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -45,57 +54,57 @@
 
     <!-- HERO SECTION -->
     <section class="hero-section">
-      <div class="voice-badge voice-estudio">Pingado Studios Apresenta</div>
+      <div class="voice-badge voice-estudio" data-i18n="home.hero.badge">Pingado Studios Apresenta</div>
       <img src="assets/img/logo-locked-unit.png" alt="Locked Unit Logo" class="hero-logo-img">
-      <h1 class="hero-title">ESCAPE ROOM Terror EM PRIMEIRA PESSOA</h1>
-      <p class="hero-tagline">Um maníaco viciado em Escape Room te sequestrou! Você tem 30 minutos para desvendar os puzzles e escapar! Ah, é! Cuidado com o Sr. Augustinho!</p>
+      <h1 class="hero-title" data-i18n="home.hero.title">ESCAPE ROOM Terror EM PRIMEIRA PESSOA</h1>
+      <p class="hero-tagline" data-i18n="home.hero.tagline">Um maníaco viciado em Escape Room te sequestrou! Você tem 30 minutos para desvendar os puzzles e escapar! Ah, é! Cuidado com o Sr. Augustinho!</p>
 
       <div class="hero-actions">
-        <a href="locked-unit.html" class="btn btn-primary">Conhecer o Jogo</a>
-        <a href="design-system.html" class="btn btn-outline">Explorar Design System</a>
-        <a href="press-kit.html" class="btn btn-outline">Press Kit Oficial</a>
+        <a href="locked-unit.html" class="btn btn-primary" data-i18n="home.hero.ctaGame">Conhecer o Jogo</a>
+        <a href="design-system.html" class="btn btn-outline" data-i18n="home.hero.ctaDS">Explorar Design System</a>
+        <a href="press-kit.html" class="btn btn-outline" data-i18n="home.hero.ctaPress">Press Kit Oficial</a>
       </div>
     </section>
 
     <!-- PRÉVIA DA ATMOSFERA & VOZ DO JOGO -->
     <section style="margin: var(--space-6) 0;" class="">
-      <div class="voice-badge voice-interfone">Transmissão do Depósito • Voz de Lucas</div>
-      <div class="interfone-quote">"Maria! Finalmente acordou... Não se preocupe, você não deu PT, apesar de parecer muito a festa de ontem... Você tem 30 minutos para descobrir a senha do cofre e pegar a chave! E cuidado com o Augustinho, não deixe ele te capturar... BOA SORTE!"</div>
+      <div class="voice-badge voice-interfone" data-i18n="home.intercom.badge">Transmissão do Depósito • Voz de Lucas</div>
+      <div class="interfone-quote" data-i18n="home.intercom.quote">"Maria! Finalmente acordou... Não se preocupe, você não deu PT, apesar de parecer muito a festa de ontem... Você tem 30 minutos para descobrir a senha do cofre e pegar a chave! E cuidado com o Augustinho, não deixe ele te capturar... BOA SORTE!"</div>
     </section>
 
     <!-- PILARES DO PROJETO -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-manual">Arquitetura de Projeto</div>
-        <h2 class="section-title">Pilares de Locked Unit</h2>
-        <p class="section-desc">Princípios conceituais desenvolvidos no 4º Semestre de Jogos Digitais do Senac Santo Amaro.</p>
+        <div class="voice-badge voice-manual" data-i18n="home.pillars.badge">Arquitetura de Projeto</div>
+        <h2 class="section-title" data-i18n="home.pillars.title">Pilares de Locked Unit</h2>
+        <p class="section-desc" data-i18n="home.pillars.desc">Princípios conceituais desenvolvidos no 4º Semestre de Jogos Digitais do Senac Santo Amaro.</p>
       </div>
 
       <div class="cards-grid">
         <div class="card">
-          <div class="voice-badge voice-interfone">Imersão Psicológica</div>
-          <h3 class="card-title">Terror Sem Combate</h3>
-          <p style="color: var(--color-text-medium); font-size: 0.95rem;" class="">A tensão não nasce de monstros sobrenaturais, mas do isolamento, da perseguição durante o raciocínio dos puzzles e da vulnerabilidade de uma universitária perdida.</p>
+          <div class="voice-badge voice-interfone" data-i18n="home.pillars.c1.badge">Imersão Psicológica</div>
+          <h3 class="card-title" data-i18n="home.pillars.c1.title">Terror Sem Combate</h3>
+          <p style="color: var(--color-text-medium); font-size: 0.95rem;" class="" data-i18n="home.pillars.c1.desc">A tensão não nasce de monstros sobrenaturais, mas do isolamento, da perseguição durante o raciocínio dos puzzles e da vulnerabilidade de uma universitária perdida.</p>
         </div>
 
         <div class="card">
-          <div class="voice-badge voice-manual">Game Design</div>
-          <h3 class="card-title">Vertical Slice Completo</h3>
-          <p style="color: var(--color-text-medium); font-size: 0.95rem;" class="">Duas fases funcionais: Fase 1 (Investigação 3D, pistas de festa e abertura do cofre) e Fase 2 (Totem Genius de 7 estágios com mecânica de vigilância pela janela).</p>
+          <div class="voice-badge voice-manual" data-i18n="home.pillars.c2.badge">Game Design</div>
+          <h3 class="card-title" data-i18n="home.pillars.c2.title">Vertical Slice Completo</h3>
+          <p style="color: var(--color-text-medium); font-size: 0.95rem;" class="" data-i18n="home.pillars.c2.desc">Duas fases funcionais: Fase 1 (Investigação 3D, pistas de festa e abertura do cofre) e Fase 2 (Totem Genius de 7 estágios com mecânica de vigilância pela janela).</p>
         </div>
 
         <div class="card">
-          <div class="voice-badge voice-manual">UX &amp; UI</div>
-          <h3 class="card-title">DESIGN SYSTEM </h3>
-          <p style="color: var(--color-text-medium); font-size: 0.95rem;" class="">
+          <div class="voice-badge voice-manual" data-i18n="home.pillars.c3.badge">UX &amp; UI</div>
+          <h3 class="card-title" data-i18n="home.pillars.c3.title">DESIGN SYSTEM </h3>
+          <p style="color: var(--color-text-medium); font-size: 0.95rem;" class="" data-i18n="home.pillars.c3.desc">
             Tokens padronizados de cor, tipografia industrial naval e mapeamento completo dos 15 verbos e efeitos visuais/sonoros do core loop.
           </p>
         </div>
 
         <div class="card">
-          <div class="voice-badge voice-estudio">Inclusão Real</div>
-          <h3 class="card-title">Acessibilidade Integrada</h3>
-          <p style="color: var(--color-text-medium); font-size: 0.95rem;" class="">Ajuste de FOV (60° a 110°), calibragem e controle da iluminação (50% a 250%), Modo Câmera Confortável (anti-sickeness), puzzles com feedback multimodal síncrono e o ajuste manual da sensibilidade.</p>
+          <div class="voice-badge voice-estudio" data-i18n="home.pillars.c4.badge">Inclusão Real</div>
+          <h3 class="card-title" data-i18n="home.pillars.c4.title">Acessibilidade Integrada</h3>
+          <p style="color: var(--color-text-medium); font-size: 0.95rem;" class="" data-i18n="home.pillars.c4.desc">Ajuste de FOV (60° a 110°), calibragem e controle da iluminação (50% a 250%), Modo Câmera Confortável (anti-sickeness), puzzles com feedback multimodal síncrono e o ajuste manual da sensibilidade.</p>
         </div>
       </div>
     </section>
@@ -103,34 +112,34 @@
     <!-- NAVEGAÇÃO DO PORTAL -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-estudio">Explore o Portal</div>
-        <h2 class="section-title">Seções Disponíveis</h2>
+        <div class="voice-badge voice-estudio" data-i18n="home.explore.badge">Explore o Portal</div>
+        <h2 class="section-title" data-i18n="home.explore.title">Seções Disponíveis</h2>
         <p class="section-desc"></p>
       </div>
 
       <div class="cards-grid">
         <div class="card">
-          <h3 class="card-title">O Jogo &amp; Fases</h3>
-          <p style="color: var(--color-text-medium); font-size: 0.95rem; margin-bottom: var(--space-3);" class="">Conheça o enredo detalhado, o perfil dos personagens (Maria, Lucas, Augustinho), o fluxo dos dois puzzles e a ambientação inspirada em uma festa universitária.</p>
-          <a href="locked-unit.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;">Ver Detalhes do Jogo →</a>
+          <h3 class="card-title" data-i18n="home.explore.c1.title">O Jogo &amp; Fases</h3>
+          <p style="color: var(--color-text-medium); font-size: 0.95rem; margin-bottom: var(--space-3);" class="" data-i18n="home.explore.c1.desc">Conheça o enredo detalhado, o perfil dos personagens (Maria, Lucas, Augustinho), o fluxo dos dois puzzles e a ambientação inspirada em uma festa universitária.</p>
+          <a href="locked-unit.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;" data-i18n="home.explore.c1.cta">Ver Detalhes do Jogo →</a>
         </div>
 
         <div class="card">
-          <h3 class="card-title">Design System</h3>
-          <p style="color: var(--color-text-medium); font-size: 0.95rem; margin-bottom: var(--space-3);" class="">Acesse as diretrizes de interface: paleta de cores Genius copiável, tipografia e tabela de efeitos táteis.</p>
-          <a href="design-system.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;">Abrir Design System →</a>
+          <h3 class="card-title" data-i18n="home.explore.c2.title">Design System</h3>
+          <p style="color: var(--color-text-medium); font-size: 0.95rem; margin-bottom: var(--space-3);" class="" data-i18n="home.explore.c2.desc">Acesse as diretrizes de interface: paleta de cores Genius copiável, tipografia e tabela de efeitos táteis.</p>
+          <a href="design-system.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;" data-i18n="home.explore.c2.cta">Abrir Design System →</a>
         </div>
 
         <div class="card">
-          <h3 class="card-title">Press Kit Oficial</h3>
-          <p style="color: var(--color-text-medium); font-size: 0.95rem; margin-bottom: var(--space-3);" class="">Textos de divulgação jornalística, ficha técnica, especificações de classificação indicativa e assets gráficos.</p>
-          <a href="press-kit.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;">Acessar Press Kit →</a>
+          <h3 class="card-title" data-i18n="home.explore.c3.title">Press Kit Oficial</h3>
+          <p style="color: var(--color-text-medium); font-size: 0.95rem; margin-bottom: var(--space-3);" class="" data-i18n="home.explore.c3.desc">Textos de divulgação jornalística, ficha técnica, especificações de classificação indicativa e assets gráficos.</p>
+          <a href="press-kit.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;" data-i18n="home.explore.c3.cta">Acessar Press Kit →</a>
         </div>
 
         <div class="card">
-          <h3 class="card-title">Sobre a Pingado Studios</h3>
-          <p style="color: var(--color-text-medium); font-size: 0.95rem; margin-bottom: var(--space-3);" class="">História do estúdio, perfil das desenvolvedoras Larissa Kimie e Helen Alves, e histórico de projetos voltados a ODS.</p>
-          <a href="sobre.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;">Conhecer a Equipe →</a>
+          <h3 class="card-title" data-i18n="home.explore.c4.title">Sobre a Pingado Studios</h3>
+          <p style="color: var(--color-text-medium); font-size: 0.95rem; margin-bottom: var(--space-3);" class="" data-i18n="home.explore.c4.desc">História do estúdio, perfil das desenvolvedoras Larissa Kimie e Helen Alves, e histórico de projetos voltados a ODS.</p>
+          <a href="sobre.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.85rem;" data-i18n="home.explore.c4.cta">Conhecer a Equipe →</a>
         </div>
       </div>
     </section>
@@ -139,13 +148,13 @@
     <section style="background: rgba(0, 210, 255, 0.05); border: 1px solid rgba(0, 210, 255, 0.3); border-radius: var(--radius-md); padding: var(--space-5); margin: var(--space-7) 0;" class="">
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-3);" class="">
         <div class="">
-          <div class="voice-badge voice-manual">Gerenciamento de Conteúdo</div>
-          <h3 style="font-family: var(--font-heading); font-size: 1.5rem; text-transform: uppercase; color: var(--color-text-high);" class="">
+          <div class="voice-badge voice-manual" data-i18n="home.admin.badge">Gerenciamento de Conteúdo</div>
+          <h3 style="font-family: var(--font-heading); font-size: 1.5rem; text-transform: uppercase; color: var(--color-text-high);" class="" data-i18n="home.admin.title">
             Painel Administrativo do Estúdio
           </h3>
-          <p style="color: var(--color-text-medium); max-width: 720px; font-size: 0.95rem; margin-top: 6px;" class="">Este portal conta com uma área restrita (/admin/) apenas para moderadoras do Studio pode acessa-las.</p>
+          <p style="color: var(--color-text-medium); max-width: 720px; font-size: 0.95rem; margin-top: 6px;" class="" data-i18n="home.admin.desc">Este portal conta com uma área restrita (/admin/) apenas para moderadoras do Studio pode acessa-las.</p>
         </div>
-        <a href="admin/" class="btn btn-outline" style="border-color: var(--color-primary-cyan); color: var(--color-primary-cyan);">
+        <a href="admin/" class="btn btn-outline" style="border-color: var(--color-primary-cyan); color: var(--color-primary-cyan);" data-i18n="home.admin.cta">
           Acessar Editor CMS ⚙
         </a>
       </div>
@@ -157,22 +166,23 @@
   <footer class="site-footer">
     <div class="footer-container">
       <div class="">
-        <p style="color: var(--color-text-high); font-weight: 600;" class="">Pingado Studios © 2025 — Locked Unit</p>
+        <p style="color: var(--color-text-high); font-weight: 600;" class="" data-i18n="footer.copy2025">Pingado Studios © 2025 — Locked Unit</p>
         <p style="font-size: 0.8rem; margin-top: 4px;" class=""></p>
         <p style="font-size: 0.8rem; color: var(--color-text-muted);" class=""></p>
       </div>
 
       <ul class="footer-links">
-        <li><a href="index.html" class="">Início</a></li>
-        <li class=""><a href="locked-unit.html" class="">O Jogo</a></li>
-        <li><a href="design-system.html">Design System</a></li>
-        <li><a href="press-kit.html">Press Kit</a></li>
-        <li class=""><a href="sobre.html" class="">Sobre</a></li>
+        <li><a href="index.html" class="" data-i18n="nav.home">Início</a></li>
+        <li class=""><a href="locked-unit.html" class="" data-i18n="nav.game">O Jogo</a></li>
+        <li><a href="design-system.html" data-i18n="nav.ds">Design System</a></li>
+        <li><a href="press-kit.html" data-i18n="nav.press">Press Kit</a></li>
+        <li class=""><a href="sobre.html" class="" data-i18n="nav.about">Sobre</a></li>
         <li class=""><a href="admin/" class="">Admin CMS</a></li>
       </ul>
     </div>
   </footer>
 
+  <script src="assets/js/i18n.js"></script>
   <script src="assets/js/app.js"></script>
 
 </body></html>

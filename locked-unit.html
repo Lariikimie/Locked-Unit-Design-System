@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-lt-installed="true" class=""><link type="text/css" id="dark-mode" rel="stylesheet" href=""><style type="text/css" id="dark-mode-сustom-style"></style><style type="text/css" id="dark-mode-theme-changer-style"></style><head>
+<html lang="pt-BR"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>O Jogo — Locked Unit | Pingado Studios</title>
   <meta name="description" content="Conheça a história, mecânicas e estrutura das duas fases do Vertical Slice de Locked Unit: Escape Room Horror desenvolvido pela Pingado Studios.">
   <link rel="icon" type="image/png" href="assets/img/logo-pingado.png">
   <link rel="stylesheet" href="assets/css/style.css">
-<style></style><style></style><style></style><style></style></head>
-<body>
+</head>
+<body data-page-id="locked-unit">
 
   <!-- CABEÇALHO & NAVEGAÇÃO -->
   <header class="site-header">
@@ -16,27 +16,36 @@
         <img src="assets/img/logo-pingado.png" alt="Logo Pingado Studios" class="brand-logo-img">
         <div class="brand-text-wrap">
           <span class="brand-name">Pingado Studios</span>
-          <span class="brand-sub">Locked Unit Portal</span>
+          <span class="brand-sub" data-i18n="nav.brandSub">Locked Unit Portal</span>
         </div>
       </a>
 
-      <!-- Botão Hambúrguer Mobile -->
-      <button class="nav-toggle-btn" aria-label="Abrir Menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <div class="header-right-actions">
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link" data-i18n="nav.home">Início</a></li>
+            <li><a href="locked-unit.html" class="nav-link active" data-i18n="nav.game">O Jogo</a></li>
+            <li><a href="design-system.html" class="nav-link" data-i18n="nav.ds">Design System</a></li>
+            <li><a href="press-kit.html" class="nav-link" data-i18n="nav.press">Press Kit</a></li>
+            <li><a href="sobre.html" class="nav-link" data-i18n="nav.about">Sobre</a></li>
+            <li><a href="admin/" class="nav-admin-btn" data-i18n-html="nav.admin"><span>⚙</span> Admin CMS</a></li>
+          </ul>
+        </nav>
 
-      <nav>
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Início</a></li>
-          <li><a href="locked-unit.html" class="nav-link active">O Jogo</a></li>
-          <li><a href="design-system.html" class="nav-link">Design System</a></li>
-          <li><a href="press-kit.html" class="nav-link">Press Kit</a></li>
-          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
-          <li><a href="admin/" class="nav-admin-btn"><span>⚙</span> Admin CMS</a></li>
-        </ul>
-      </nav>
+        <!-- Seletor de Idioma -->
+        <div class="lang-switcher" role="group" aria-label="Selecionar idioma / Language selector">
+          <button type="button" class="lang-btn active" data-set-lang="pt" aria-pressed="true">PT</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- Botão Hambúrguer Mobile -->
+        <button class="nav-toggle-btn" aria-label="Abrir Menu" data-i18n-aria="nav.openMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -47,36 +56,36 @@
     <section class="hero-section" style="padding-top: var(--space-5);">
       <div class="" style="background-color: rgb(10, 13, 18);"></div>
       <h1 class="hero-title" style="font-size: 110px; font-family: &quot;Rubik Dirt&quot;, cursive;">LOCKED <span class="">UNIT</span></h1>
-      <p class="hero-tagline">Uma experiência de Escape Room Terror ambientada em um deposito industrial em campinas. Sem armas, sem inventários: apenas o raciocínio sob o pânico e o relógio correndo.</p>
+      <p class="hero-tagline" data-i18n="game.hero.tagline">Uma experiência de Escape Room Terror ambientada em um deposito industrial em campinas. Sem armas, sem inventários: apenas o raciocínio sob o pânico e o relógio correndo.</p>
 
-      <div class="interfone-quote" style="max-width: 860px; margin: var(--space-4) auto; text-align: left; font-size: 18px;">"Maria... você achou mesmo que acabou? O Augustinho já começou a ronda pelo pátio de containers. Ele não é de conversar. Se você quiser voltar para o seu apartamento em Barão Geraldo, vai ter que me provar que é tão inteligente quanto dizia nos corredores da faculdade."</div>
+      <div class="interfone-quote" style="max-width: 860px; margin: var(--space-4) auto; text-align: left; font-size: 18px;" data-i18n="game.hero.quote">"Maria... você achou mesmo que acabou? O Augustinho já começou a ronda pelo pátio de containers. Ele não é de conversar. Se você quiser voltar para o seu apartamento em Barão Geraldo, vai ter que me provar que é tão inteligente quanto dizia nos corredores da faculdade."</div>
     </section>
 
     <!-- SINOPSE E CONTEXTO NARRATIVO -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-estudio">VISÃO AUTORAL</div>
-        <h2 class="section-title">Sinopse Narrativa</h2>
-        <p class="section-desc">O terror psicológico nascido de ambientes e situações cotidianas da juventude universitária.</p>
+        <div class="voice-badge voice-estudio" data-i18n="game.synopsis.badge">VISÃO AUTORAL</div>
+        <h2 class="section-title" data-i18n="game.synopsis.title">Sinopse Narrativa</h2>
+        <p class="section-desc" data-i18n="game.synopsis.desc">O terror psicológico nascido de ambientes e situações cotidianas da juventude universitária.</p>
       </div>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--space-5); align-items: start;" class="">
         <div class="">
-          <p style="margin-bottom: var(--space-3); color: var(--color-text-high); font-size: 1.05rem; line-height: 1.7;" class="">Maria acorda com uma forte dor de cabeça, A última lembrança é de uma festa universitária em Campinas, música alta e risadas com amigos. Agora, ela está presa em um depósito de containers desativados.</p>
-          <p style="margin-bottom: var(--space-3); color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7;" class="">Através de alto-falantes espalhados pela estrutura, surge uma voz desconhecida — um cara que transformou sua obsessão silenciosa por Maria em um jogo sádico de lógica e fuga. Ele espalhou pistas, códigos e itens da noite anterior pelo local, desafiando-a a provar seu valor intelectual para merecer a liberdade.</p>
-          <p style="color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7;" class="">Para tornar a punição real, Ele tem um capanga: Augustinho, um guarda noturno, que percorre o pátio. Se ele avistar Maria fora de um esconderijo, não haverá diálogo, ela será pega!</p>
+          <p style="margin-bottom: var(--space-3); color: var(--color-text-high); font-size: 1.05rem; line-height: 1.7;" class="" data-i18n="game.synopsis.p1">Maria acorda com uma forte dor de cabeça, A última lembrança é de uma festa universitária em Campinas, música alta e risadas com amigos. Agora, ela está presa em um depósito de containers desativados.</p>
+          <p style="margin-bottom: var(--space-3); color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7;" class="" data-i18n="game.synopsis.p2">Através de alto-falantes espalhados pela estrutura, surge uma voz desconhecida — um cara que transformou sua obsessão silenciosa por Maria em um jogo sádico de lógica e fuga. Ele espalhou pistas, códigos e itens da noite anterior pelo local, desafiando-a a provar seu valor intelectual para merecer a liberdade.</p>
+          <p style="color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7;" class="" data-i18n="game.synopsis.p3">Para tornar a punição real, Ele tem um capanga: Augustinho, um guarda noturno, que percorre o pátio. Se ele avistar Maria fora de um esconderijo, não haverá diálogo, ela será pega!</p>
         </div>
 
         <div class="card" style="border-left: 4px solid var(--color-hazard-yellow);">
-          <div class="voice-badge voice-manual">Ficha de Produção</div>
-          <h3 class="card-title" style="font-size: 1.15rem;">Especificações do Vertical Slice</h3>
+          <div class="voice-badge voice-manual" data-i18n="game.specs.badge">Ficha de Produção</div>
+          <h3 class="card-title" style="font-size: 1.15rem;" data-i18n="game.specs.title">Especificações do Vertical Slice</h3>
           <ul style="list-style: none; margin-top: var(--space-3); display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem;" class="">
-            <li class=""><strong style="color: var(--color-primary-cyan);">Motor:</strong> Unity 6 (6000.4.0f1) Universal Render Pipeline (URP)</li>
-            <li class=""><strong style="color: var(--color-primary-cyan);" class="">Perspectiva:</strong> Primeira Pessoa com câmera estabilizada</li>
-            <li class=""><strong style="color: var(--color-primary-cyan);">Tempo Limite Global:</strong> 30 Minutos em tempo real</li>
-            <li class=""><strong style="color: var(--color-primary-cyan);" class="">Escopo Entregue:</strong> 2 Fases completas e jogáveis (Cofre &amp; Genius)</li>
-            <li class=""><strong style="color: var(--color-primary-cyan);">Sem Combate:</strong> Furtividade, linha de visão e mecânica Gaze Freeze</li>
-            <li class="">Acessibilidade: Slider FOV, Iluminação, Anti-Sickness, Sensibilidade e Áudio Legendado</li>
+            <li class="" data-i18n-html="game.specs.li1"><strong style="color: var(--color-primary-cyan);">Motor:</strong> Unity 6 (6000.4.0f1) Universal Render Pipeline (URP)</li>
+            <li class="" data-i18n-html="game.specs.li2"><strong style="color: var(--color-primary-cyan);" class="">Perspectiva:</strong> Primeira Pessoa com câmera estabilizada</li>
+            <li class="" data-i18n-html="game.specs.li3"><strong style="color: var(--color-primary-cyan);">Tempo Limite Global:</strong> 30 Minutos em tempo real</li>
+            <li class="" data-i18n-html="game.specs.li4"><strong style="color: var(--color-primary-cyan);" class="">Escopo Entregue:</strong> 2 Fases completas e jogáveis (Cofre &amp; Genius)</li>
+            <li class="" data-i18n-html="game.specs.li5"><strong style="color: var(--color-primary-cyan);">Sem Combate:</strong> Furtividade, linha de visão e mecânica Gaze Freeze</li>
+            <li class="" data-i18n-html="game.specs.li6">Acessibilidade: Slider FOV, Iluminação, Anti-Sickness, Sensibilidade e Áudio Legendado</li>
           </ul>
         </div>
       </div>
@@ -85,85 +94,86 @@
     <!-- PERSONAGENS -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-manual">Relações Diegéticas</div>
-        <h2 class="section-title">Personagens Principais</h2>
+        <div class="voice-badge voice-manual" data-i18n="game.chars.badge">Relações Diegéticas</div>
+        <h2 class="section-title" data-i18n="game.chars.title">Personagens Principais</h2>
         <p class="section-desc"></p>
       </div>
 
       <div class="cards-grid">
         <div class="card">
-          <div class="voice-badge voice-estudio">Protagonista</div>
-          <h3 class="card-title">Maria (A Jogadora)</h3>
-          <p style="color: var(--color-text-medium); font-size: 0.92rem; line-height: 1.6;" class="">
+          <div class="voice-badge voice-estudio" data-i18n="game.chars.maria.badge">Protagonista</div>
+          <h3 class="card-title" data-i18n="game.chars.maria.title">Maria (A Jogadora)</h3>
+          <p style="color: var(--color-text-medium); font-size: 0.92rem; line-height: 1.6;" class="" data-i18n="game.chars.maria.desc">
             Estudante universitária de 21 anos. Determinada, astuta, porém fisicamente vulnerável. Não possui armas nem poderes especiais. 
             Sua sobrevivência depende exclusivamente de sua percepção ambiental, capacidade de conectar pistas desconexas e manter a calma sob pressão de tempo.
           </p>
         </div>
 
         <div class="card">
-          <div class="voice-badge voice-interfone">O Arquiteto</div>
-          <h3 class="card-title" style="font-family: Oswald, sans-serif;">Lucas (A Voz do Interfone)</h3>
-          <p style="color: var(--color-text-medium); font-size: 0.92rem; line-height: 1.6;" class="">Psicopata que orquestrou o confinamento. Controlador e manipulador, ele não se expõe fisicamente, mas monitora Maria por câmeras de segurança. Comunica-se por alto-falantes espalhados, alternando entre incentivos cínicos, desdém e dicas sarcásticas quando o tempo está esgotando.</p>
-        </div><div class="card">
-          <div class="voice-badge voice-interfone">A AMEAÇA FÍSICA</div>
-          <h3 class="card-title" style="font-family: Oswald, sans-serif;"><div class=""><span style="font-size: 21.6px;" class="">AUGUSTINHO (O GUARDA)</span></div></h3>
-          <p style="color: var(--color-text-medium); font-size: 0.92rem; line-height: 1.6;" class=""><div><span style="font-size: 14.72px;" class="">O Capanga contratado pelo Lucas para fazer seu trabalho sujo.</span></div><div class=""><br></div></p>
+          <div class="voice-badge voice-interfone" data-i18n="game.chars.lucas.badge">O Arquiteto</div>
+          <h3 class="card-title" style="font-family: Oswald, sans-serif;" data-i18n="game.chars.lucas.title">Lucas (A Voz do Interfone)</h3>
+          <p style="color: var(--color-text-medium); font-size: 0.92rem; line-height: 1.6;" class="" data-i18n="game.chars.lucas.desc">Psicopata que orquestrou o confinamento. Controlador e manipulador, ele não se expõe fisicamente, mas monitora Maria por câmeras de segurança. Comunica-se por alto-falantes espalhados, alternando entre incentivos cínicos, desdém e dicas sarcásticas quando o tempo está esgotando.</p>
         </div>
 
-        
+        <div class="card">
+          <div class="voice-badge voice-interfone" data-i18n="game.chars.augusto.badge">A AMEAÇA FÍSICA</div>
+          <h3 class="card-title" style="font-family: Oswald, sans-serif;"><span style="font-size: 21.6px;" data-i18n="game.chars.augusto.title">AUGUSTINHO (O GUARDA)</span></h3>
+          <p style="color: var(--color-text-medium); font-size: 0.92rem; line-height: 1.6;" class="" data-i18n="game.chars.augusto.desc">O Capanga contratado pelo Lucas para fazer seu trabalho sujo.</p>
+        </div>
       </div>
     </section>
 
     <!-- DETALHAMENTO DAS DUAS FASES DO VERTICAL SLICE -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-manual">Estrutura de Fases</div>
-        <h2 class="section-title">O Vertical Slice de Duas Fases</h2>
-        <p class="section-desc">Duas experiências de puzzle de naturezas contrastantes: dedução lógica e memória rítmica sob vigilância.</p>
+        <div class="voice-badge voice-manual" data-i18n="game.stages.badge">Estrutura de Fases</div>
+        <h2 class="section-title" data-i18n="game.stages.title">O Vertical Slice de Duas Fases</h2>
+        <p class="section-desc" data-i18n="game.stages.desc">Duas experiências de puzzle de naturezas contrastantes: dedução lógica e memória rítmica sob vigilância.</p>
       </div>
 
       <!-- FASE 1 -->
       <div class="card" style="margin-bottom: var(--space-5); padding: var(--space-5);">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3);" class="">
           <div class="">
-            <span class="badge-key" style="font-size: 0.9rem; padding: 4px 10px;">FASE 01</span>
-            <h3 style="font-family: var(--font-heading); font-size: 1.6rem; text-transform: uppercase; margin-top: 6px; color: var(--color-text-high);" class="">Um patio DE CONTAINERS &amp; O COFRE </h3>
+            <span class="badge-key" style="font-size: 0.9rem; padding: 4px 10px;" data-i18n="game.stage1.key">FASE 01</span>
+            <h3 style="font-family: var(--font-heading); font-size: 1.6rem; text-transform: uppercase; margin-top: 6px; color: var(--color-text-high);" class="" data-i18n="game.stage1.title">Um patio DE CONTAINERS &amp; O COFRE </h3>
           </div>
-          <div class="voice-badge voice-manual">Puzzle Investigativo 3D</div>
+          <div class="voice-badge voice-manual" data-i18n="game.stage1.badge">Puzzle Investigativo 3D</div>
         </div>
 
-        <p style="color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7; margin-bottom: var(--space-4);" class="">Na Fase 1, Maria deve sair da primeira sala e explorar o pátio do depósito de containers. O objetivo é desvendar a combinação de 7 dígitos de um cofre robusto. O Jogador utiliza o sistema de Inspeção 3D em 360 Graus (E), pegando objetos deixados por Lucas — como garrafas de bebidas, copos descartáveis, cartazes. cerveja e etc. Ao combinar as pistas em ordem cronológica, descobre-se o código, liberando a chave da Sala 2.</p>
+        <p style="color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7; margin-bottom: var(--space-4);" class="" data-i18n="game.stage1.desc">Na Fase 1, Maria deve sair da primeira sala e explorar o pátio do depósito de containers. O objetivo é desvendar a combinação de 7 dígitos de um cofre robusto. O Jogador utiliza o sistema de Inspeção 3D em 360 Graus (E), pegando objetos deixados por Lucas — como garrafas de bebidas, copos descartáveis, cartazes. cerveja e etc. Ao combinar as pistas em ordem cronológica, descobre-se o código, liberando a chave da Sala 2.</p>
 
         <!-- ESPAÇO PARA PRINT DA FASE 1 -->
-        <img class="preview-img" alt="Augustinho em moddo passeio.gif" style="max-width: 100%; border-radius: 8px; display: block; margin: 16px auto;" src="assets/img/uploads/augustinho-em-moddo-passeio.gif">
-      </div><img class="preview-img" alt="Coletando chave.gif" style="max-width: 100%; border-radius: 8px; display: block; margin: 16px auto;" src="assets/img/uploads/coletando-chave.gif">
+        <img class="preview-img" alt="Augustinho em modo passeio" style="max-width: 100%; border-radius: 8px; display: block; margin: 16px auto;" src="assets/img/uploads/augustinho-em-moddo-passeio.gif">
+      </div>
+      <img class="preview-img" alt="Coletando chave" style="max-width: 100%; border-radius: 8px; display: block; margin: 16px auto;" src="assets/img/uploads/coletando-chave.gif">
 
       <!-- FASE 2 -->
       <div class="card" style="padding: var(--space-5);">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3);" class="">
           <div class="">
-            <span class="badge-key" style="font-size: 0.9rem; padding: 4px 10px; background: rgba(240, 182, 4, 0.15); color: var(--color-hazard-yellow); border-color: var(--color-hazard-yellow);">FASE 02</span>
-            <h3 style="font-family: var(--font-heading); font-size: 1.6rem; text-transform: uppercase; margin-top: 6px; color: var(--color-text-high);" class="">UM PUZZLE DE SEQUENCIAS SOBRE PRESSÃO</h3>
+            <span class="badge-key" style="font-size: 0.9rem; padding: 4px 10px; background: rgba(240, 182, 4, 0.15); color: var(--color-hazard-yellow); border-color: var(--color-hazard-yellow);" data-i18n="game.stage2.key">FASE 02</span>
+            <h3 style="font-family: var(--font-heading); font-size: 1.6rem; text-transform: uppercase; margin-top: 6px; color: var(--color-text-high);" class="" data-i18n="game.stage2.title">UM PUZZLE DE SEQUENCIAS SOBRE PRESSÃO</h3>
           </div>
-          <div class="voice-badge voice-interfone">Memória &amp; Gaze Freeze</div>
+          <div class="voice-badge voice-interfone" data-i18n="game.stage2.badge">Memória &amp; Gaze Freeze</div>
         </div>
 
-        <p style="color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7; margin-bottom: var(--space-4);" class="">Maria é presa em uma sala temática de aniversario e precisa acertar a sequencia de 7 luzes sonoras.</p>
+        <p style="color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7; margin-bottom: var(--space-4);" class="" data-i18n="game.stage2.p1">Maria é presa em uma sala temática de aniversario e precisa acertar a sequencia de 7 luzes sonoras.</p>
 
-        <p style="color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7; margin-bottom: var(--space-4);" class="">O twist de tensão: enquanto a sequência é reproduzida, o Augustinho caminha lentamente do lado de fora da grande janela de vidro. O jogador precisa dividir sua atenção: se continuar olhando apenas para os botões, Augustinho alcança a janela e invade. Para impedir sua aproximação, Maria deve aplicar a mecânica Gaze Freeze (olhar diretamente para o Augustinho através do vidro para paralisar seu passo temporariamente), gerenciando a memória dos padrões coloridos e a vigilância externa simultaneamente.</p>
+        <p style="color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7; margin-bottom: var(--space-4);" class="" data-i18n="game.stage2.p2">O twist de tensão: enquanto a sequência é reproduzida, o Augustinho caminha lentamente do lado de fora da grande janela de vidro. O jogador precisa dividir sua atenção: se continuar olhando apenas para os botões, Augustinho alcança a janela e invade. Para impedir sua aproximação, Maria deve aplicar a mecânica Gaze Freeze (olhar diretamente para o Augustinho através do vidro para paralisar seu passo temporariamente), gerenciando a memória dos padrões coloridos e a vigilância externa simultaneamente.</p>
 
         <!-- ESPAÇO PARA PRINT DA FASE 2 -->
-        <img class="preview-img" alt="botao sendo pressionado.gif" style="max-width: 100%; border-radius: 8px; display: block; margin: 16px auto;" src="assets/img/uploads/botao-sendo-pressionado.gif">
+        <img class="preview-img" alt="Botão sendo pressionado" style="max-width: 100%; border-radius: 8px; display: block; margin: 16px auto;" src="assets/img/uploads/botao-sendo-pressionado.gif">
       </div>
     </section>
 
     <!-- CALL TO ACTION -->
     <section style="text-align: center; margin: var(--space-7) 0;" class="">
-      <h2 style="font-family: var(--font-heading); font-size: 2rem; text-transform: uppercase; margin-bottom: var(--space-3);" class="">
+      <h2 style="font-family: var(--font-heading); font-size: 2rem; text-transform: uppercase; margin-bottom: var(--space-3);" class="" data-i18n="game.cta.title">
         Quer entender como construímos as interfaces e regras de jogo?
       </h2>
       <div class="hero-actions" style="margin-top: var(--space-4);">
-        <a href="design-system.html" class="btn btn-primary">Ver Design System Completo</a>
+        <a href="design-system.html" class="btn btn-primary" data-i18n="game.cta.btn">Ver Design System Completo</a>
         <a href="press-kit.html" class=""></a>
       </div>
     </section>
@@ -174,22 +184,23 @@
   <footer class="site-footer">
     <div class="footer-container">
       <div class="">
-        <p style="color: var(--color-text-high); font-weight: 600;" class="">Pingado Studios © 2026 — Locked Unit</p>
-        <p style="font-size: 0.8rem; margin-top: 4px;" class="">Centro Universitário Senac Santo Amaro • Bacharelado em Jogos Digitais</p>
-        <p style="font-size: 0.8rem; color: var(--color-text-muted);" class="">Orientação: Profª. Beatriz Blanco (Design de Interface) &amp; Profª. Eliana Helena</p>
+        <p style="color: var(--color-text-high); font-weight: 600;" class="" data-i18n="footer.copy2026">Pingado Studios © 2026 — Locked Unit</p>
+        <p style="font-size: 0.8rem; margin-top: 4px;" class="" data-i18n="footer.university">Centro Universitário Senac Santo Amaro • Bacharelado em Jogos Digitais</p>
+        <p style="font-size: 0.8rem; color: var(--color-text-muted);" class="" data-i18n="footer.advisingMain">Orientação: Profª. Beatriz Blanco (Design de Interface) &amp; Profª. Eliana Helena</p>
       </div>
 
       <ul class="footer-links">
-        <li><a href="index.html">Início</a></li>
-        <li><a href="locked-unit.html">O Jogo</a></li>
-        <li><a href="design-system.html">Design System</a></li>
-        <li><a href="press-kit.html">Press Kit</a></li>
-        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="index.html" data-i18n="nav.home">Início</a></li>
+        <li><a href="locked-unit.html" data-i18n="nav.game">O Jogo</a></li>
+        <li><a href="design-system.html" data-i18n="nav.ds">Design System</a></li>
+        <li><a href="press-kit.html" data-i18n="nav.press">Press Kit</a></li>
+        <li><a href="sobre.html" data-i18n="nav.about">Sobre</a></li>
         <li><a href="admin/">Admin CMS</a></li>
       </ul>
     </div>
   </footer>
 
+  <script src="assets/js/i18n.js"></script>
   <script src="assets/js/app.js"></script>
 
 </body></html>

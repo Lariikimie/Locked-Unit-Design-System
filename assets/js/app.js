@@ -9,8 +9,19 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
 });
 
+// Helper de texto UI bilíngue
+function getUiText(key, fallback) {
+  if (window.LockedUnitI18n && typeof window.LockedUnitI18n.ui === 'function') {
+    return window.LockedUnitI18n.ui(key);
+  }
+  return fallback;
+}
+
 // Toast de Notificação
-function showToast(message = "Copiado para a área de transferência!") {
+function showToast(message) {
+  if (!message) {
+    message = getUiText('copiedDefault', 'Copiado para a área de transferência!');
+  }
   let toast = document.querySelector('.toast-notice');
   if (!toast) {
     toast = document.createElement('div');
@@ -35,12 +46,11 @@ function initCopyButtons() {
       if (!textToCopy) return;
 
       navigator.clipboard.writeText(textToCopy).then(() => {
-        const originalText = button.textContent;
-        button.textContent = "Copiado!";
-        showToast(`Copiado: ${textToCopy}`);
-        
+        button.textContent = getUiText('copied', 'Copiado!');
+        showToast(`${getUiText('copiedPrefix', 'Copiado:')} ${textToCopy}`);
+
         setTimeout(() => {
-          button.textContent = originalText;
+          button.textContent = getUiText('copy', 'Copiar');
         }, 1500);
       }).catch(err => {
         console.error("Erro ao copiar texto:", err);
@@ -48,7 +58,7 @@ function initCopyButtons() {
     });
   });
 
-  // Botões de cópia de snippets do Mídia Kit
+  // Botões de cópia de snippets do Press Kit
   document.querySelectorAll('[data-copy-target]').forEach(button => {
     button.addEventListener('click', (e) => {
       e.preventDefault();
@@ -58,12 +68,11 @@ function initCopyButtons() {
 
       const text = targetElement.innerText || targetElement.textContent;
       navigator.clipboard.writeText(text.trim()).then(() => {
-        const originalText = button.textContent;
-        button.textContent = "Texto Copiado!";
-        showToast("Texto copiado para a área de transferência!");
-        
+        button.textContent = getUiText('textCopied', 'Texto Copiado!');
+        showToast(getUiText('textCopiedToast', 'Texto copiado para a área de transferência!'));
+
         setTimeout(() => {
-          button.textContent = originalText;
+          button.textContent = getUiText('copyText', 'Copiar Texto');
         }, 1800);
       });
     });

@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class=""><link type="text/css" id="dark-mode" rel="stylesheet" href=""><style type="text/css" id="dark-mode-сustom-style"></style><style type="text/css" id="dark-mode-theme-changer-style"></style><head>
+<html lang="pt-BR"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sobre o Estúdio — Pingado Studios | Locked Unit</title>
   <meta name="description" content="Conheça a história da Pingado Studios, o perfil das desenvolvedoras Larissa Kimie e Helen Alves, as orientadoras acadêmicas e os projetos anteriores focados em ODS.">
   <link rel="icon" type="image/png" href="assets/img/logo-pingado.png">
   <link rel="stylesheet" href="assets/css/style.css">
-<style></style><style></style></head>
-<body>
+</head>
+<body data-page-id="sobre">
 
   <!-- CABEÇALHO & NAVEGAÇÃO -->
   <header class="site-header">
@@ -16,27 +16,36 @@
         <img src="assets/img/uploads/pingadostudios.jpeg" alt="Logo Pingado Studios" class="brand-logo-img">
         <div class="brand-text-wrap">
           <span class="brand-name">Pingado Studios</span>
-          <span class="brand-sub">Locked Unit Portal</span>
+          <span class="brand-sub" data-i18n="nav.brandSub">Locked Unit Portal</span>
         </div>
       </a>
 
-      <!-- Botão Hambúrguer Mobile -->
-      <button class="nav-toggle-btn" aria-label="Abrir Menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <div class="header-right-actions">
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link" data-i18n="nav.home">Início</a></li>
+            <li><a href="locked-unit.html" class="nav-link" data-i18n="nav.game">O Jogo</a></li>
+            <li><a href="design-system.html" class="nav-link" data-i18n="nav.ds">Design System</a></li>
+            <li><a href="press-kit.html" class="nav-link" data-i18n="nav.press">Press Kit</a></li>
+            <li><a href="sobre.html" class="nav-link active" data-i18n="nav.about">Sobre</a></li>
+            <li><a href="admin/" class="nav-admin-btn" data-i18n-html="nav.admin"><span>⚙</span> Admin CMS</a></li>
+          </ul>
+        </nav>
 
-      <nav>
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Início</a></li>
-          <li><a href="locked-unit.html" class="nav-link">O Jogo</a></li>
-          <li><a href="design-system.html" class="nav-link">Design System</a></li>
-          <li><a href="press-kit.html" class="nav-link">Press Kit</a></li>
-          <li><a href="sobre.html" class="nav-link active">Sobre</a></li>
-          <li><a href="admin/" class="nav-admin-btn"><span class="">⚙</span> Admin CMS</a></li>
-        </ul>
-      </nav>
+        <!-- Seletor de Idioma -->
+        <div class="lang-switcher" role="group" aria-label="Selecionar idioma / Language selector">
+          <button type="button" class="lang-btn active" data-set-lang="pt" aria-pressed="true">PT</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- Botão Hambúrguer Mobile -->
+        <button class="nav-toggle-btn" aria-label="Abrir Menu" data-i18n-aria="nav.openMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -45,33 +54,32 @@
 
     <!-- HERO DO SOBRE -->
     <section class="hero-section" style="padding-top: var(--space-5);">
-      
       <h1 class="hero-title">PINGADO <span class="">STUDIOS</span></h1>
-      <p class="hero-tagline">Da pausa para o café nas padarias de bairro para a criação de mundos de suspense, criativos e com acessibilidade.</p>
+      <p class="hero-tagline" data-i18n="about.hero.tagline">Da pausa para o café nas padarias de bairro para a criação de mundos de suspense, criativos e com acessibilidade.</p>
     </section>
 
     <!-- ORIGEM E FILOSOFIA -->
     <section style="margin: var(--space-6) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-estudio">Nossa História</div>
-        <h2 class="section-title">Pingado</h2>
-        <p class="section-desc">Como o clássico pingado brasileiro inspirou uma visão autoral de desenvolvimento independente.</p>
+        <div class="voice-badge voice-estudio" data-i18n="about.story.badge">Nossa História</div>
+        <h2 class="section-title" data-i18n="about.story.title">Pingado</h2>
+        <p class="section-desc" data-i18n="about.story.desc">Como o clássico pingado brasileiro inspirou uma visão autoral de desenvolvimento independente.</p>
       </div>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--space-5); align-items: center;" class="">
         <div class="">
-          <p style="margin-bottom: var(--space-3); color: var(--color-text-high); font-size: 1.05rem; line-height: 1.7;" class="">O nome Pingado Studios nasceu dos jogos produzidos no curso técnico de jogos digitais, uma mistura de inspirações brasileiras. O "pingado" — café com uma dose justa de leite servido no copo americano escaldante — é o símbolo máximo da resiliência, do cotidiano brasileiro.</p>
-          <p style="margin-bottom: var(--space-3); color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7;" class="">Formada no curso de Bacharelado em Jogos Digitais do Centro Universitário Senac Santo Amaro, nossa equipe tem como princípio fundamental criar obras que conversem com a nossa realidade. Acreditamos que o terror mais perturbador não vem de mansões góticas distantes, mas de ambientes familiares que se tornam hostis: o conforto de casa, a festa de república universitária que foge do controle, e as relações interpessoais que cruzam a fronteira do consentimento.</p>
-          <p style="color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7;" class="">Nossa missão é desenvolver jogos eletrônicos e analógicos com compromisso com a acessibilidade de múltiplos públicos.</p>
+          <p style="margin-bottom: var(--space-3); color: var(--color-text-high); font-size: 1.05rem; line-height: 1.7;" class="" data-i18n="about.story.p1">O nome Pingado Studios nasceu dos jogos produzidos no curso técnico de jogos digitais, uma mistura de inspirações brasileiras. O "pingado" — café com uma dose justa de leite servido no copo americano escaldante — é o símbolo máximo da resiliência, do cotidiano brasileiro.</p>
+          <p style="margin-bottom: var(--space-3); color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7;" class="" data-i18n="about.story.p2">Formada no curso de Bacharelado em Jogos Digitais do Centro Universitário Senac Santo Amaro, nossa equipe tem como princípio fundamental criar obras que conversem com a nossa realidade. Acreditamos que o terror mais perturbador não vem de mansões góticas distantes, mas de ambientes familiares que se tornam hostis: o conforto de casa, a festa de república universitária que foge do controle, e as relações interpessoais que cruzam a fronteira do consentimento.</p>
+          <p style="color: var(--color-text-medium); font-size: 0.95rem; line-height: 1.7;" class="" data-i18n="about.story.p3">Nossa missão é desenvolver jogos eletrônicos e analógicos com compromisso com a acessibilidade de múltiplos públicos.</p>
         </div>
 
         <div style="text-align: center; background: var(--color-surface-container); border: 1px solid var(--color-border-metal); border-radius: var(--radius-md); padding: var(--space-5);" class="">
           <img src="assets/img/logo-pingado.png" alt="Pingado Studios Emblema" style="width: 140px; margin: 0 auto var(--space-3); border-radius: 50%; box-shadow: 0 0 25px rgba(240, 26, 18, 0.35);" class="">
           <h3 style="font-family: var(--font-heading); font-size: 1.4rem; text-transform: uppercase; color: var(--color-text-high);" class="">Pingado Studios</h3>
-          <p style="font-size: 0.85rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); letter-spacing: 0.1em; text-transform: uppercase;" class="">
+          <p style="font-size: 0.85rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); letter-spacing: 0.1em; text-transform: uppercase;" class="" data-i18n="about.story.values">
             Autonomia • Inclusão • Identidade
           </p>
-          <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-top: var(--space-3); line-height: 1.5;" class="">"Um café quente para despertar a mente."</p>
+          <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-top: var(--space-3); line-height: 1.5;" class="" data-i18n="about.story.motto">"Um café quente para despertar a mente."</p>
         </div>
       </div>
     </section>
@@ -79,34 +87,34 @@
     <!-- AS DESENVOLVEDORAS -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-manual">Corpo Criativo &amp; Técnico</div>
-        <h2 class="section-title">As Desenvolvedoras</h2>
-        <p class="section-desc">A equipe multidisciplinar que projetou e executou Locked Unit.</p>
+        <div class="voice-badge voice-manual" data-i18n="about.devs.badge">Corpo Criativo &amp; Técnico</div>
+        <h2 class="section-title" data-i18n="about.devs.title">As Desenvolvedoras</h2>
+        <p class="section-desc" data-i18n="about.devs.desc">A equipe multidisciplinar que projetou e executou Locked Unit.</p>
       </div>
 
       <div class="cards-grid">
         <!-- LARISSA -->
         <div class="card" style="border-top: 4px solid var(--color-hazard-yellow);">
-          <div class="voice-badge voice-estudio">Game Design &amp; Sistemas</div>
+          <div class="voice-badge voice-estudio" data-i18n="about.devs.l.badge">Game Design &amp; Sistemas</div>
           <h3 class="card-title">Larissa Kimie Ito Vieira Cassiano</h3>
-          <p style="font-size: 0.85rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: var(--space-3);" class="">
+          <p style="font-size: 0.85rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: var(--space-3);" class="" data-i18n="about.devs.l.role">
             Líder de Game Design • UI/UX Designer • Programadora de Gameplay &amp; Roteirista
           </p>
-          <p style="font-size: 0.92rem; color: var(--color-text-medium); line-height: 1.6; margin-bottom: var(--space-3);" class="">Idealizadora dos sistemas interativos de Locked Unit. Responsável pela concepção mecânica, game designer, dublagem, modelagem 3D, tech art, texturas, arquitetura do Design System, produção, implementação de acessibilidade e programação da Fase 1 e 2.</p>
-          <p style="font-size: 0.85rem; font-family: var(--font-code); color: var(--color-primary-cyan);" class="">
+          <p style="font-size: 0.92rem; color: var(--color-text-medium); line-height: 1.6; margin-bottom: var(--space-3);" class="" data-i18n="about.devs.l.desc">Idealizadora dos sistemas interativos de Locked Unit. Responsável pela concepção mecânica, game designer, dublagem, modelagem 3D, tech art, texturas, arquitetura do Design System, produção, implementação de acessibilidade e programação da Fase 1 e 2.</p>
+          <p style="font-size: 0.85rem; font-family: var(--font-code); color: var(--color-primary-cyan);" class="" data-i18n="about.devs.l.contact">
             Contato: Larissa_kimie@hotmail.com
           </p>
         </div>
 
         <!-- HELEN -->
         <div class="card" style="border-top: 4px solid var(--color-primary-cyan);">
-          <div class="voice-badge voice-manual">Arte Técnica &amp; IA</div>
+          <div class="voice-badge voice-manual" data-i18n="about.devs.h.badge">Arte Técnica &amp; IA</div>
           <h3 class="card-title">Helen Rayssa Santos Alves</h3>
-          <p style="font-size: 0.85rem; color: var(--color-primary-cyan); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: var(--space-3);" class="">
+          <p style="font-size: 0.85rem; color: var(--color-primary-cyan); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: var(--space-3);" class="" data-i18n="about.devs.h.role">
             Technical Artist • Modeladora 3D de Cenários e Props • Programadora de IA
           </p>
-          <p style="font-size: 0.92rem; color: var(--color-text-medium); line-height: 1.6; margin-bottom: var(--space-3);" class="">Responsável pelo concept arte. Responsável pela modelagem e texturização dos props 3D, designer UI/UX e implementou a máquina de estados da inteligência artificial do segurança Augustinho.</p>
-          <p style="font-size: 0.85rem; font-family: var(--font-code); color: var(--color-primary-cyan);" class="">
+          <p style="font-size: 0.92rem; color: var(--color-text-medium); line-height: 1.6; margin-bottom: var(--space-3);" class="" data-i18n="about.devs.h.desc">Responsável pelo concept arte. Responsável pela modelagem e texturização dos props 3D, designer UI/UX e implementou a máquina de estados da inteligência artificial do segurança Augustinho.</p>
+          <p style="font-size: 0.85rem; font-family: var(--font-code); color: var(--color-primary-cyan);" class="" data-i18n="about.devs.h.contact">
             Contato: helenrayssaalves@gmail.com
           </p>
         </div>
@@ -116,22 +124,22 @@
     <!-- ORIENTAÇÃO ACADÊMICA SENAC -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-manual">Mentoria &amp; Avaliação</div>
-        <h2 class="section-title">Orientação Docente</h2>
-        <p class="section-desc">O projeto foi estruturado sob o metodológico de docentes do Senac Santo Amaro.</p>
+        <div class="voice-badge voice-manual" data-i18n="about.adv.badge">Mentoria &amp; Avaliação</div>
+        <h2 class="section-title" data-i18n="about.adv.title">Orientação Docente</h2>
+        <p class="section-desc" data-i18n="about.adv.desc">O projeto foi estruturado sob o metodológico de docentes do Senac Santo Amaro.</p>
       </div>
 
       <div class="cards-grid">
         <div class="card">
-          <div class="voice-badge voice-manual">Design de Interface</div>
-          <h3 class="card-title">Profª. Beatriz Blanco</h3>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium); line-height: 1.6;" class="">Especialista em Game UX/UI e Cultura de Jogos. Conduziu as diretrizes do Design System de Locked Unit, orientando o uso da matriz de tom de voz, tokens de design, tabela de verbos e efeitos táteis (Game Juice), e as boas práticas de acessibilidade e legibilidade visual.</p>
+          <div class="voice-badge voice-manual" data-i18n="about.adv.b.badge">Design de Interface</div>
+          <h3 class="card-title" data-i18n="about.adv.b.name">Profª. Beatriz Blanco</h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-medium); line-height: 1.6;" class="" data-i18n="about.adv.b.desc">Especialista em Game UX/UI e Cultura de Jogos. Conduziu as diretrizes do Design System de Locked Unit, orientando o uso da matriz de tom de voz, tokens de design, tabela de verbos e efeitos táteis (Game Juice), e as boas práticas de acessibilidade e legibilidade visual.</p>
         </div>
 
         <div class="card">
-          <div class="voice-badge voice-estudio">Produção de Jogos</div>
-          <h3 class="card-title">PROFª. ELIANA HELENA DIB</h3>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium); line-height: 1.6;" class="">Cordenadora do Projeto. Acompanhou o planejamento do escopo do Vertical Slice, a viabilidade de entrega das 2 fases funcionais e o alinhamento pedagógico às competências do 5º semestre de Jogos Digitais.</p>
+          <div class="voice-badge voice-estudio" data-i18n="about.adv.e.badge">Produção de Jogos</div>
+          <h3 class="card-title" data-i18n="about.adv.e.name">PROFª. ELIANA HELENA DIB</h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-medium); line-height: 1.6;" class="" data-i18n="about.adv.e.desc">Cordenadora do Projeto. Acompanhou o planejamento do escopo do Vertical Slice, a viabilidade de entrega das 2 fases funcionais e o alinhamento pedagógico às competências do 5º semestre de Jogos Digitais.</p>
         </div>
       </div>
     </section>
@@ -139,28 +147,28 @@
     <!-- TRAJETÓRIA E PROJETOS ODS ANTERIORES -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-estudio">Compromisso Social &amp; Histórico</div>
-        <h2 class="section-title">Trajetória e Projetos Anteriores (ODS)</h2>
-        <p class="section-desc">O compromisso da equipe com os Objetivos de Desenvolvimento Sustentável da ONU ao longo da graduação.</p>
+        <div class="voice-badge voice-estudio" data-i18n="about.sdg.badge">Compromisso Social &amp; Histórico</div>
+        <h2 class="section-title" data-i18n="about.sdg.title">Trajetória e Projetos Anteriores (ODS)</h2>
+        <p class="section-desc" data-i18n="about.sdg.desc">O compromisso da equipe com os Objetivos de Desenvolvimento Sustentável da ONU ao longo da graduação.</p>
       </div>
 
       <div class="cards-grid">
         <!-- GUARDIÕES DA FLORESTA -->
         <div class="card">
-          <div class="voice-badge voice-manual" style="background: rgba(0, 210, 255, 0.15); color: var(--color-primary-cyan);">ODS 11.4 • Patrimônio Cultural</div>
-          <h3 class="card-title">Guardiões da Floresta</h3>
-          <p style="font-size: 0.85rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: 8px;" class="">
+          <div class="voice-badge voice-manual" style="background: rgba(0, 210, 255, 0.15); color: var(--color-primary-cyan);" data-i18n="about.sdg.c1.badge">ODS 11.4 • Patrimônio Cultural</div>
+          <h3 class="card-title" data-i18n="about.sdg.c1.title">Guardiões da Floresta</h3>
+          <p style="font-size: 0.85rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: 8px;" class="" data-i18n="about.sdg.c1.sub">
             Jogo de Tabuleiro Analógico Inclusivo
           </p>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium); line-height: 1.6;" class="">Projetado para valorizar os saberes e a proteção cultural dos povos originários do Brasil. Destacou-se pela produção de componentes táteis em madeira, cartas com relevos texturizados e manual de regras integralmente transcrito em Braille, garantindo que jogadores com deficiência visual joguem.</p>
+          <p style="font-size: 0.9rem; color: var(--color-text-medium); line-height: 1.6;" class="" data-i18n="about.sdg.c1.desc">Projetado para valorizar os saberes e a proteção cultural dos povos originários do Brasil. Destacou-se pela produção de componentes táteis em madeira, cartas com relevos texturizados e manual de regras integralmente transcrito em Braille, garantindo que jogadores com deficiência visual joguem.</p>
         </div>
 
         <!-- GRITOS DE UM PASSADO SILENCIADO -->
         <div class="card">
-          <div class="voice-badge voice-interfone" style="background: rgba(255, 42, 42, 0.15); color: var(--color-alert-red);">ODS 5.2 •  Igualdade de gênero </div>
-          <h3 class="card-title">Gritos de um Passado Silenciado</h3>
-          <p style="font-size: 0.85rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: 8px;" class="">VISUAL NOVEL INVESTIGATIVA</p>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium); line-height: 1.6;" class="">
+          <div class="voice-badge voice-interfone" style="background: rgba(255, 42, 42, 0.15); color: var(--color-alert-red);" data-i18n="about.sdg.c2.badge">ODS 5.2 •  Igualdade de gênero </div>
+          <h3 class="card-title" data-i18n="about.sdg.c2.title">Gritos de um Passado Silenciado</h3>
+          <p style="font-size: 0.85rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: 8px;" class="" data-i18n="about.sdg.c2.sub">VISUAL NOVEL INVESTIGATIVA</p>
+          <p style="font-size: 0.9rem; color: var(--color-text-medium); line-height: 1.6;" class="" data-i18n="about.sdg.c2.desc">
             Obra focada na reflexão crítica sobre feminicídio, violência de gênero e tráfico humano. A trama expôs as tensões e os mecanismos de manipulação 
             psicológica sofridos por mulheres confinadas, provocando debate sobre segurança pública e apoio psicológico às vítimas.
           </p>
@@ -168,12 +176,12 @@
 
         <!-- LOCKED UNIT -->
         <div class="card">
-          <div class="voice-badge voice-estudio" style="background: rgba(240, 182, 4, 0.15); color: var(--color-hazard-yellow);">ODS 4 &amp; 10 • Inclusão &amp; Educação</div>
-          <h3 class="card-title">Locked Unit</h3>
-          <p style="font-size: 0.85rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: 8px;" class="">
+          <div class="voice-badge voice-estudio" style="background: rgba(240, 182, 4, 0.15); color: var(--color-hazard-yellow);" data-i18n="about.sdg.c3.badge">ODS 4 &amp; 10 • Inclusão &amp; Educação</div>
+          <h3 class="card-title" data-i18n="about.sdg.c3.title">Locked Unit</h3>
+          <p style="font-size: 0.85rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: 8px;" class="" data-i18n="about.sdg.c3.sub">
             Escape Room Horror 3D (PC)
           </p>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium); line-height: 1.6;" class="">
+          <p style="font-size: 0.9rem; color: var(--color-text-medium); line-height: 1.6;" class="" data-i18n="about.sdg.c3.desc">
             Consolidação de maturidade técnica do 4º semestre: horror de alta densidade psicológica sem apelo a combates ou sustos baratos, 
             com implementação pioneira de recursos nativos contra cinetose (labirintite) e puzzles multimodais acessíveis a pessoas daltônicas e surdas.
           </p>
@@ -187,22 +195,23 @@
   <footer class="site-footer">
     <div class="footer-container">
       <div class="">
-        <p style="color: var(--color-text-high); font-weight: 600;" class="">Pingado Studios © 2026 — Locked Unit</p>
-        <p style="font-size: 0.8rem; margin-top: 4px;" class="">Centro Universitário Senac Santo Amaro • Bacharelado em Jogos Digitais</p>
-        <p style="font-size: 0.8rem; color: var(--color-text-muted);" class="">Orientação: Profª. Beatriz Blanco (Design de Interface) &amp; Profª. Eliana Helena</p>
+        <p style="color: var(--color-text-high); font-weight: 600;" class="" data-i18n="footer.copy2026">Pingado Studios © 2026 — Locked Unit</p>
+        <p style="font-size: 0.8rem; margin-top: 4px;" class="" data-i18n="footer.university">Centro Universitário Senac Santo Amaro • Bacharelado em Jogos Digitais</p>
+        <p style="font-size: 0.8rem; color: var(--color-text-muted);" class="" data-i18n="footer.advisingMain">Orientação: Profª. Beatriz Blanco (Design de Interface) &amp; Profª. Eliana Helena</p>
       </div>
 
       <ul class="footer-links">
-        <li><a href="index.html">Início</a></li>
-        <li class=""><a href="locked-unit.html">O Jogo</a></li>
-        <li class=""><a href="design-system.html" class="">Design System</a></li>
-        <li><a href="press-kit.html" class="">Press Kit</a></li>
-        <li><a href="sobre.html" class="">Sobre</a></li>
+        <li><a href="index.html" data-i18n="nav.home">Início</a></li>
+        <li class=""><a href="locked-unit.html" data-i18n="nav.game">O Jogo</a></li>
+        <li class=""><a href="design-system.html" class="" data-i18n="nav.ds">Design System</a></li>
+        <li><a href="press-kit.html" class="" data-i18n="nav.press">Press Kit</a></li>
+        <li><a href="sobre.html" class="" data-i18n="nav.about">Sobre</a></li>
         <li class=""><a href="admin/" class="">Admin CMS</a></li>
       </ul>
     </div>
   </footer>
 
+  <script src="assets/js/i18n.js"></script>
   <script src="assets/js/app.js"></script>
 
 </body></html>

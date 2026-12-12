@@ -351,6 +351,10 @@ img {
   margin-bottom: 6px;
 }
 
+html[lang="en"] .interfone-quote::before {
+  content: "WAREHOUSE INTERCOM";
+}
+
 /* Hero Section */
 .hero-section {
   padding: var(--space-7) 0 var(--space-6);
@@ -970,5 +974,237 @@ img {
     flex-direction: column;
     gap: 8px;
     width: 100%;
+  }
+}
+
+/* ==========================================================================
+   SISTEMA BILÍNGUE (PT-BR / EN) — SELETOR NO CABEÇALHO & MODAL INICIAL
+   ========================================================================== */
+
+.header-right-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: rgba(20, 25, 34, 0.9);
+  border: 1px solid var(--color-border-metal);
+  border-radius: var(--radius-sm);
+  padding: 3px 6px;
+}
+
+.lang-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-text-muted);
+  font-family: var(--font-hud);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.lang-btn:hover {
+  color: var(--color-text-high);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.lang-btn.active {
+  background: var(--color-hazard-yellow);
+  color: var(--color-bg-deep);
+}
+
+.lang-sep {
+  color: var(--color-border-light);
+  font-size: 0.78rem;
+  user-select: none;
+}
+
+/* Modal de Seleção de Idioma na Primeira Abertura */
+body.lang-gate-open {
+  overflow: hidden;
+}
+
+.lang-gate-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: radial-gradient(circle at center, rgba(20, 25, 34, 0.92) 0%, rgba(7, 9, 13, 0.98) 100%);
+  backdrop-filter: blur(14px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  animation: langGateFadeIn 0.25s ease forwards;
+}
+
+.lang-gate-overlay.closing {
+  animation: langGateFadeOut 0.28s ease forwards;
+}
+
+@keyframes langGateFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes langGateFadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+.lang-gate-card {
+  width: 100%;
+  max-width: 600px;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-light);
+  border-top: 4px solid var(--color-hazard-yellow);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6) var(--space-5);
+  text-align: center;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.85), 0 0 35px rgba(240, 182, 4, 0.12);
+}
+
+.lang-gate-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.lang-gate-studio-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  box-shadow: 0 0 18px rgba(240, 26, 18, 0.4);
+}
+
+.lang-gate-game-logo {
+  max-height: 48px;
+  width: auto;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.7));
+}
+
+.lang-gate-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.45rem, 3.6vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-high);
+  margin-bottom: var(--space-2);
+}
+
+.lang-gate-title span {
+  color: var(--color-hazard-yellow);
+}
+
+.lang-gate-subtitle {
+  color: var(--color-text-medium);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-bottom: var(--space-5);
+}
+
+.lang-gate-subtitle span {
+  color: var(--color-text-muted);
+}
+
+.lang-gate-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.lang-choice-btn {
+  background: var(--color-surface-container);
+  border: 1px solid var(--color-border-metal);
+  border-radius: var(--radius-md);
+  padding: var(--space-4) var(--space-3);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: all var(--transition-fast);
+  color: var(--color-text-high);
+}
+
+.lang-choice-btn:hover,
+.lang-choice-btn:focus-visible {
+  outline: none;
+  border-color: var(--color-hazard-yellow);
+  background: rgba(240, 182, 4, 0.1);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-glow-yellow);
+}
+
+.lang-choice-btn.lang-choice-en:hover,
+.lang-choice-btn.lang-choice-en:focus-visible {
+  border-color: var(--color-primary-cyan);
+  background: rgba(0, 210, 255, 0.1);
+  box-shadow: var(--shadow-glow-cyan);
+}
+
+.lang-choice-code {
+  font-family: var(--font-code);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-hazard-yellow);
+  letter-spacing: 0.12em;
+  background: rgba(240, 182, 4, 0.12);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 4px;
+}
+
+.lang-choice-btn.lang-choice-en .lang-choice-code {
+  color: var(--color-primary-cyan);
+  background: rgba(0, 210, 255, 0.12);
+}
+
+.lang-choice-name {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-high);
+}
+
+.lang-choice-meta {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.lang-gate-footnote {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  line-height: 1.45;
+}
+
+@media (max-width: 768px) {
+  .header-right-actions {
+    gap: 8px;
+  }
+
+  .lang-btn {
+    padding: 5px 7px;
+    font-size: 0.8rem;
+  }
+
+  .lang-gate-card {
+    padding: var(--space-5) var(--space-3);
+  }
+
+  .lang-gate-actions {
+    grid-template-columns: 1fr;
   }
 }

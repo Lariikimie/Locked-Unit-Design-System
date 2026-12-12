@@ -6,8 +6,8 @@
   <meta name="description" content="Press Kit oficial de Locked Unit: releases prontos para publicação, ficha técnica completa, regras de marca e download de logos e artes em alta resolução.">
   <link rel="icon" type="image/png" href="assets/img/logo-pingado.png">
   <link rel="stylesheet" href="assets/css/style.css">
-<style></style><style></style></head>
-<body>
+</head>
+<body data-page-id="press-kit">
 
   <!-- CABEÇALHO & NAVEGAÇÃO -->
   <header class="site-header">
@@ -16,27 +16,36 @@
         <img src="assets/img/logo-pingado.png" alt="Logo Pingado Studios" class="brand-logo-img">
         <div class="brand-text-wrap">
           <span class="brand-name">Pingado Studios</span>
-          <span class="brand-sub">Locked Unit Portal</span>
+          <span class="brand-sub" data-i18n="nav.brandSub">Locked Unit Portal</span>
         </div>
       </a>
 
-      <!-- Botão Hambúrguer Mobile -->
-      <button class="nav-toggle-btn" aria-label="Abrir Menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <div class="header-right-actions">
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link" data-i18n="nav.home">Início</a></li>
+            <li><a href="locked-unit.html" class="nav-link" data-i18n="nav.game">O Jogo</a></li>
+            <li><a href="design-system.html" class="nav-link" data-i18n="nav.ds">Design System</a></li>
+            <li><a href="press-kit.html" class="nav-link active" data-i18n="nav.press">Press Kit</a></li>
+            <li><a href="sobre.html" class="nav-link" data-i18n="nav.about">Sobre</a></li>
+            <li><a href="admin/" class="nav-admin-btn" data-i18n-html="nav.admin"><span>⚙</span> Admin CMS</a></li>
+          </ul>
+        </nav>
 
-      <nav>
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Início</a></li>
-          <li><a href="locked-unit.html" class="nav-link">O Jogo</a></li>
-          <li><a href="design-system.html" class="nav-link">Design System</a></li>
-          <li><a href="press-kit.html" class="nav-link active">Press Kit</a></li>
-          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
-          <li><a href="admin/" class="nav-admin-btn"><span>⚙</span> Admin CMS</a></li>
-        </ul>
-      </nav>
+        <!-- Seletor de Idioma -->
+        <div class="lang-switcher" role="group" aria-label="Selecionar idioma / Language selector">
+          <button type="button" class="lang-btn active" data-set-lang="pt" aria-pressed="true">PT</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- Botão Hambúrguer Mobile -->
+        <button class="nav-toggle-btn" aria-label="Abrir Menu" data-i18n-aria="nav.openMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -45,60 +54,60 @@
 
     <!-- HERO DO PRESS KIT -->
     <section class="hero-section" style="padding-top: var(--space-5);">
-      <div class="voice-badge voice-imprensa"> PRESS KIT OFICIAL</div>
-      <h1 class="hero-title">PRESS <span class="">KIT</span></h1>
-      <p class="hero-tagline">Informações oficiais, ficha técnica, textos prontos para matéria e ativos visuais com atalho de copiar e colar para jornalistas, criadores de conteúdo e pesquisadores acadêmicos.</p>
+      <div class="voice-badge voice-imprensa" data-i18n="press.hero.badge"> PRESS KIT OFICIAL</div>
+      <h1 class="hero-title" data-i18n-html="press.hero.title">PRESS <span class="">KIT</span></h1>
+      <p class="hero-tagline" data-i18n="press.hero.tagline">Informações oficiais, ficha técnica, textos prontos para matéria e ativos visuais com atalho de copiar e colar para jornalistas, criadores de conteúdo e pesquisadores acadêmicos.</p>
     </section>
 
     <!-- FICHA TÉCNICA COMPLETA -->
     <section style="margin: var(--space-6) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-manual">Dados Oficiais de Produção</div>
-        <h2 class="section-title">Ficha Técnica</h2>
-        <p class="section-desc">Especificações cadastrais de Locked Unit e da desenvolvedora Pingado Studios.</p>
+        <div class="voice-badge voice-manual" data-i18n="press.fact.badge">Dados Oficiais de Produção</div>
+        <h2 class="section-title" data-i18n="press.fact.title">Ficha Técnica</h2>
+        <p class="section-desc" data-i18n="press.fact.desc">Especificações cadastrais de Locked Unit e da desenvolvedora Pingado Studios.</p>
       </div>
 
       <div class="table-responsive">
         <table class="ds-table">
           <tbody>
             <tr>
-              <th style="width: 28%;" class="">Título do Jogo</th>
-              <td style="color: var(--color-text-high); font-weight: 600;" class="">Locked Unit: Escape Room Horror</td>
+              <th style="width: 28%;" class="" data-i18n="press.fact.k1">Título do Jogo</th>
+              <td style="color: var(--color-text-high); font-weight: 600;" class="" data-i18n="press.fact.v1">Locked Unit: Escape Room Horror</td>
             </tr>
             <tr>
-              <th class="">Desenvolvedora</th>
-              <td class="">Pingado Studios </td>
+              <th class="" data-i18n="press.fact.k2">Desenvolvedora</th>
+              <td class="" data-i18n="press.fact.v2">Pingado Studios </td>
             </tr>
             <tr>
-              <th class="">Plataforma de Lançamento</th>
-              <td class="">PC (Windows 10/11 - 64 bits)</td>
+              <th class="" data-i18n="press.fact.k3">Plataforma de Lançamento</th>
+              <td class="" data-i18n="press.fact.v3">PC (Windows 10/11 - 64 bits)</td>
             </tr>
             <tr>
-              <th>Motor de Desenvolvimento</th>
-              <td class="">Unity 6 (6000.4.0f1) Universal Render Pipeline (URP)</td>
+              <th data-i18n="press.fact.k4">Motor de Desenvolvimento</th>
+              <td class="" data-i18n="press.fact.v4">Unity 6 (6000.4.0f1) Universal Render Pipeline (URP)</td>
             </tr>
             <tr>
-              <th>Gênero</th>
-              <td class="">Escape Room Terror / Suspense Psicológico em Primeira Pessoa</td>
+              <th data-i18n="press.fact.k5">Gênero</th>
+              <td class="" data-i18n="press.fact.v5">Escape Room Terror / Suspense Psicológico em Primeira Pessoa</td>
             </tr>
             <tr>
-              <th>Classificação Indicativa</th>
-              <td class="">16 ANOS (Violência psicológica, confinamento claustrofóbico, Sequestro , Drogas e linguagem informal com tensão)</td>
+              <th data-i18n="press.fact.k6">Classificação Indicativa</th>
+              <td class="" data-i18n="press.fact.v6">16 ANOS (Violência psicológica, confinamento claustrofóbico, Sequestro , Drogas e linguagem informal com tensão)</td>
             </tr>
             <tr>
-              <th>Duração Estimada</th>
-              <td class="">Aproximadamente 30 minutos (Vertical Slice com 2 Fases completas)</td>
+              <th data-i18n="press.fact.k7">Duração Estimada</th>
+              <td class="" data-i18n="press.fact.v7">Aproximadamente 30 minutos (Vertical Slice com 2 Fases completas)</td>
             </tr>
             <tr>
-              <th>Idioma</th>
-              <td class="">Português do Brasil (Dublagem integral de rádio, textos diegéticos e legendas)</td>
+              <th data-i18n="press.fact.k8">Idioma</th>
+              <td class="" data-i18n="press.fact.v8">Português do Brasil (Dublagem integral de rádio, textos diegéticos e legendas)</td>
             </tr>
             <tr>
-              <th>Contato para Imprensa</th>
+              <th data-i18n="press.fact.k9">Contato para Imprensa</th>
               <td class=""><code style="color: var(--color-primary-cyan);" class="">pingadostudios@gmail.com</code></td>
             </tr>
             <tr>
-              <th>Redes Sociais Oficiais</th>
+              <th data-i18n="press.fact.k10">Redes Sociais Oficiais</th>
               <td>
                 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px;">
                   <a href="https://www.instagram.com/pingadostudios/?hl=pt" target="_blank" rel="noopener noreferrer" class="voice-badge voice-imprensa" style="text-decoration: none; font-size: 0.75rem;">Instagram</a>
@@ -116,27 +125,27 @@
     <!-- TEXTOS PRONTOS PARA COPIAR -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-imprensa">Releases Prontos para Publicação</div>
-        <h2 class="section-title">Sinopses &amp; Textos de Divulgação</h2>
-        <p class="section-desc">Clique no botão "Copiar Texto" para obter o release formatado na sua área de transferência.</p>
+        <div class="voice-badge voice-imprensa" data-i18n="press.copy.badge">Releases Prontos para Publicação</div>
+        <h2 class="section-title" data-i18n="press.copy.title">Sinopses &amp; Textos de Divulgação</h2>
+        <p class="section-desc" data-i18n="press.copy.desc">Clique no botão "Copiar Texto" para obter o release formatado na sua área de transferência.</p>
       </div>
 
       <!-- PITCH EM 1 FRASE -->
       <div class="press-snippet-box">
         <div class="press-snippet-header">
-          <span class="press-snippet-title">Pitch em 1 Frase (Ideal para Redes Sociais)</span>
-          <button class="btn-copy-token" data-copy-target="snippet-pitch">Copiar Texto</button>
+          <span class="press-snippet-title" data-i18n="press.copy.s1.title">Pitch em 1 Frase (Ideal para Redes Sociais)</span>
+          <button class="btn-copy-token" data-copy-target="snippet-pitch" data-i18n="ui.copyText">Copiar Texto</button>
         </div>
-        <p class="press-snippet-text" id="snippet-pitch">Um escape room de terror em primeira pessoa onde uma universitária precisa desvendar os segredos de um depósito de containers antes que 30 minutos se esgotem — enquanto é vigiada por um capanga.</p>
+        <p class="press-snippet-text" id="snippet-pitch" data-i18n="press.copy.s1.text">Um escape room de terror em primeira pessoa onde uma universitária precisa desvendar os segredos de um depósito de containers antes que 30 minutos se esgotem — enquanto é vigiada por um capanga.</p>
       </div>
 
       <!-- RELEASE CURTO (50 PALAVRAS) -->
       <div class="press-snippet-box">
         <div class="press-snippet-header">
-          <span class="press-snippet-title">Release Curto (~50 Palavras - Para Listagens e Notícias Rápidas)</span>
-          <button class="btn-copy-token" data-copy-target="snippet-curta">Copiar Texto</button>
+          <span class="press-snippet-title" data-i18n="press.copy.s2.title">Release Curto (~50 Palavras - Para Listagens e Notícias Rápidas)</span>
+          <button class="btn-copy-token" data-copy-target="snippet-curta" data-i18n="ui.copyText">Copiar Texto</button>
         </div>
-        <p class="press-snippet-text" id="snippet-curta">
+        <p class="press-snippet-text" id="snippet-curta" data-i18n="press.copy.s2.text">
           Em Locked Unit, você acorda presa em um depósito industrial após uma festa universitária. Sem armas para lutar, seu único caminho é explorar containers escuros, inspecionar pistas em 3D e decifrar enigmas sob um cronômetro implacável de 30 minutos, enquanto foge da perseguição do guarda Augustinho.
         </p>
       </div>
@@ -144,63 +153,63 @@
       <!-- SINOPSE COMPLETA (150 PALAVRAS) -->
       <div class="press-snippet-box">
         <div class="press-snippet-header">
-          <span class="press-snippet-title">Sinopse Completa (~150 Palavras - Para Reviews e Artigos)</span>
-          <button class="btn-copy-token" data-copy-target="snippet-completa">Copiar Texto</button>
+          <span class="press-snippet-title" data-i18n="press.copy.s3.title">Sinopse Completa (~150 Palavras - Para Reviews e Artigos)</span>
+          <button class="btn-copy-token" data-copy-target="snippet-completa" data-i18n="ui.copyText">Copiar Texto</button>
         </div>
-        <p class="press-snippet-text" id="snippet-completa">Locked Unit é uma experiência curta e intensa de Escape Room Horror desenvolvida pela Pingado Studios. Assumindo o papel de Maria, a jogadora desperta desorientada em um complexo de containers preparado meticulosamente pelo sequestrador Lucas, um colega de faculdade obcecado por ela. Para escapar viva, Maria deve conectar fragmentos da festa da noite anterior deixados no pátio, inspecionar itens em 3D em 360 graus, abrir um cofre digital e superar um desafio rítmico de memória e vigilância contra o segurança Augustinho. O projeto destaca-se por sua inspiração na identidade urbana brasileira, mecânicas táteis de Game Juice, atmosfera de suspense sem combate e um conjunto integral de acessibilidade que inclui modos contra cinetose, fotossensibilidade e calibração de luminosidade.</p>
+        <p class="press-snippet-text" id="snippet-completa" data-i18n="press.copy.s3.text">Locked Unit é uma experiência curta e intensa de Escape Room Horror desenvolvida pela Pingado Studios. Assumindo o papel de Maria, a jogadora desperta desorientada em um complexo de containers preparado meticulosamente pelo sequestrador Lucas, um colega de faculdade obcecado por ela. Para escapar viva, Maria deve conectar fragmentos da festa da noite anterior deixados no pátio, inspecionar itens em 3D em 360 graus, abrir um cofre digital e superar um desafio rítmico de memória e vigilância contra o segurança Augustinho. O projeto destaca-se por sua inspiração na identidade urbana brasileira, mecânicas táteis de Game Juice, atmosfera de suspense sem combate e um conjunto integral de acessibilidade que inclui modos contra cinetose, fotossensibilidade e calibração de luminosidade.</p>
       </div>
 
       <!-- ASPAS DOS DESENVOLVEDORES -->
       <div class="press-snippet-box">
         <div class="press-snippet-header">
-          <span class="press-snippet-title">Aspas Oficiais das Desenvolvedoras</span>
-          <button class="btn-copy-token" data-copy-target="snippet-aspas">Copiar Texto</button>
+          <span class="press-snippet-title" data-i18n="press.copy.s4.title">Aspas Oficiais das Desenvolvedoras</span>
+          <button class="btn-copy-token" data-copy-target="snippet-aspas" data-i18n="ui.copyText">Copiar Texto</button>
         </div>
-        <p class="press-snippet-text" id="snippet-aspas">"Queremos trazer uma experiencia diferente através dos nossos puzzles, misturando a narrativa com puzzles e tensão. Em Locked Unit, o medo vem da vulnerabilidade de Maria e do relógio correndo contra o jogador. Cada pista da noite anterior que você gira nas mãos conta uma parte dessa história desconfortável." — Larissa Kimie e Helen Alves, desenvolvedoras da Pingado Studios.</p>
+        <p class="press-snippet-text" id="snippet-aspas" data-i18n="press.copy.s4.text">"Queríamos provar que é possível criar um jogo de terror sem recorrer a sustos vazios ou armas de fogo. Em Locked Unit, o medo vem da vulnerabilidade de Maria e do relógio correndo contra o jogador. Cada pista da noite anterior que você gira nas mãos conta uma parte dessa história desconfortável." — Larissa Kimie e Helen Alves, desenvolvedoras da Pingado Studios.</p>
       </div>
     </section>
 
     <!-- DESTAQUES DO PROJETO -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-manual">Diferenciais Competitivos</div>
-        <h2 class="section-title">Pontos de Destaque</h2>
-        <p class="section-desc">Características singulares do projeto para pautas e avaliações.</p>
+        <div class="voice-badge voice-manual" data-i18n="press.hi.badge">Diferenciais Competitivos</div>
+        <h2 class="section-title" data-i18n="press.hi.title">Pontos de Destaque</h2>
+        <p class="section-desc" data-i18n="press.hi.desc">Características singulares do projeto para pautas e avaliações.</p>
       </div>
 
       <div class="cards-grid">
         <div class="card">
-          <h4 style="font-family: var(--font-heading); color: var(--color-hazard-yellow); text-transform: uppercase; margin-bottom: 6px;" class="">
+          <h4 style="font-family: var(--font-heading); color: var(--color-hazard-yellow); text-transform: uppercase; margin-bottom: 6px;" class="" data-i18n="press.hi.c1.title">
             Horror Sem Combate
           </h4>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="">
+          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="" data-i18n="press.hi.c1.desc">
             A sobrevivência depende 100% de dedução lógica, furtividade e gestão da linha de visão do patrulheiro.
           </p>
         </div>
 
         <div class="card">
-          <h4 style="font-family: var(--font-heading); color: var(--color-hazard-yellow); text-transform: uppercase; margin-bottom: 6px;" class="">
+          <h4 style="font-family: var(--font-heading); color: var(--color-hazard-yellow); text-transform: uppercase; margin-bottom: 6px;" class="" data-i18n="press.hi.c2.title">
             Pressão Real de 30 Minutos
           </h4>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="">
+          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="" data-i18n="press.hi.c2.desc">
             O cronômetro corre de maneira contínua no HUD, alterando a intensidade da trilha sonora e o comportamento da luz.
           </p>
         </div>
 
         <div class="card">
-          <h4 style="font-family: var(--font-heading); color: var(--color-hazard-yellow); text-transform: uppercase; margin-bottom: 6px;">
+          <h4 style="font-family: var(--font-heading); color: var(--color-hazard-yellow); text-transform: uppercase; margin-bottom: 6px;" data-i18n="press.hi.c3.title">
             Cultura Universitária Paulista
           </h4>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="">
+          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="" data-i18n="press.hi.c3.desc">
             Cenários, gírias e objetos diegéticos inspirados nas repúblicas estudantis e noites universitárias de Campinas e São Paulo.
           </p>
         </div>
 
         <div class="card">
-          <h4 style="font-family: var(--font-heading); color: var(--color-hazard-yellow); text-transform: uppercase; margin-bottom: 6px;" class="">
+          <h4 style="font-family: var(--font-heading); color: var(--color-hazard-yellow); text-transform: uppercase; margin-bottom: 6px;" class="" data-i18n="press.hi.c4.title">
             Acessibilidade Nativa
           </h4>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="">
+          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="" data-i18n="press.hi.c4.desc">
             Modo Câmera Confortável anti-cinetose, desativação de granulação e aberração cromática, slider de FOV amplo e calibrador EV.
           </p>
         </div>
@@ -210,9 +219,9 @@
     <!-- GALERIA DE ATIVOS & DOWNLOADS -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-manual">Ativos Gráficos Oficiais</div>
-        <h2 class="section-title">Galeria de Ativos &amp; Downloads</h2>
-        <p class="section-desc">Arquivos originais para uso em matérias jornalísticas e posts de divulgação.</p>
+        <div class="voice-badge voice-manual" data-i18n="press.gal.badge">Ativos Gráficos Oficiais</div>
+        <h2 class="section-title" data-i18n="press.gal.title">Galeria de Ativos &amp; Downloads</h2>
+        <p class="section-desc" data-i18n="press.gal.desc">Arquivos originais para uso em matérias jornalísticas e posts de divulgação.</p>
       </div>
 
       <div class="cards-grid">
@@ -221,9 +230,9 @@
           <div style="background: #0f131a; padding: var(--space-4); border-radius: var(--radius-sm); margin-bottom: var(--space-3); display: flex; align-items: center; justify-content: center; height: 160px;" class="">
             <img src="assets/img/logo-pingado.png" alt="Logo Pingado Studios" style="max-height: 120px;" class="">
           </div>
-          <h4 style="font-family: var(--font-heading); text-transform: uppercase; font-size: 1.1rem; color: var(--color-text-high);" class="">Logo Pingado Studios</h4>
-          <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: var(--space-3);" class="">Formato PNG com fundo transparente • Alta Resolução</p>
-          <a href="assets/img/logo-pingado.png" download="logo-pingado-studios.png" class="btn btn-outline" style="font-size: 0.85rem; padding: 6px 14px;">Baixar Arquivo PNG ↓</a>
+          <h4 style="font-family: var(--font-heading); text-transform: uppercase; font-size: 1.1rem; color: var(--color-text-high);" class="" data-i18n="press.gal.c1.title">Logo Pingado Studios</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: var(--space-3);" class="" data-i18n="press.gal.c1.desc">Formato PNG com fundo transparente • Alta Resolução</p>
+          <a href="assets/img/logo-pingado.png" download="logo-pingado-studios.png" class="btn btn-outline" style="font-size: 0.85rem; padding: 6px 14px;" data-i18n="press.gal.c1.btn">Baixar Arquivo PNG ↓</a>
         </div>
 
         <!-- LOGO LOCKED UNIT -->
@@ -231,17 +240,20 @@
           <div style="background: #0f131a; padding: var(--space-4); border-radius: var(--radius-sm); margin-bottom: var(--space-3); display: flex; align-items: center; justify-content: center; height: 160px;" class="">
             <img src="assets/img/logo-locked-unit.png" alt="Logo Locked Unit" style="max-height: 90px;" class="">
           </div>
-          <h4 style="font-family: var(--font-heading); text-transform: uppercase; font-size: 1.1rem; color: var(--color-text-high);" class="">Logo Locked Unit</h4>
-          <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: var(--space-3);" class="">Versão oficial de título • Tipografia Rubik Dirt • PNG</p>
-          <a href="assets/img/logo-locked-unit.png" download="logo-locked-unit.png" class="btn btn-outline" style="font-size: 0.85rem; padding: 6px 14px;">Baixar Arquivo PNG ↓</a>
+          <h4 style="font-family: var(--font-heading); text-transform: uppercase; font-size: 1.1rem; color: var(--color-text-high);" class="" data-i18n="press.gal.c2.title">Logo Locked Unit</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: var(--space-3);" class="" data-i18n="press.gal.c2.desc">Versão oficial de título • Tipografia Rubik Dirt • PNG</p>
+          <a href="assets/img/logo-locked-unit.png" download="logo-locked-unit.png" class="btn btn-outline" style="font-size: 0.85rem; padding: 6px 14px;" data-i18n="press.gal.c2.btn">Baixar Arquivo PNG ↓</a>
         </div>
 
         <!-- KEY ART PLACEHOLDER -->
         <div class="card" style="text-align: center;">
-          <img class="preview-img" alt="imagem_2026-11-21_151110943.png" style="max-width: 100%; border-radius: 8px; display: block; margin: 16px auto;" src="assets/img/uploads/imagem_2026-11-21_151110943.png">
-          <h4 style="font-family: var(--font-heading); text-transform: uppercase; font-size: 1.1rem; color: var(--color-text-high);" class="">KEY ART OFICIAL MENU</h4>
-          <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: var(--space-3);" class="">Pôster principal MENU</p>
-          <span class="btn-copy-token" style="cursor: default; opacity: 0.7;">Upload via CMS Admin</span>
+          <div style="background: #0f131a; border: 2px dashed var(--color-border-metal); border-radius: var(--radius-sm); margin-bottom: var(--space-3); display: flex; flex-direction: column; align-items: center; justify-content: center; height: 160px;" class="">
+            <span style="font-size: 1.8rem; color: var(--color-text-muted);">🖼️</span>
+            <span style="font-size: 0.8rem; color: var(--color-text-muted); margin-top: 4px;">1920 x 1080 px</span>
+          </div>
+          <h4 style="font-family: var(--font-heading); text-transform: uppercase; font-size: 1.1rem; color: var(--color-text-high);" class="" data-i18n="press.gal.c3.title">KEY ART OFICIAL MENU</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: var(--space-3);" class="" data-i18n="press.gal.c3.desc">Pôster principal com Maria e o pátio de containers</p>
+          <span class="btn-copy-token" style="cursor: default; opacity: 0.7;" data-i18n="press.gal.c3.btn">Upload via CMS Admin</span>
         </div>
       </div>
     </section>
@@ -249,23 +261,23 @@
     <!-- DIRETRIZES DA MARCA -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-manual">Uso Correto de Identidade</div>
-        <h2 class="section-title">Diretrizes de Marca</h2>
-        <p class="section-desc">Instruções para preservar a legibilidade e a integridade dos logotipos.</p>
+        <div class="voice-badge voice-manual" data-i18n="press.brand.badge">Uso Correto de Identidade</div>
+        <h2 class="section-title" data-i18n="press.brand.title">Diretrizes de Marca</h2>
+        <p class="section-desc" data-i18n="press.brand.desc">Instruções para preservar a legibilidade e a integridade dos logotipos.</p>
       </div>
 
       <div class="cards-grid">
         <div class="card">
-          <h4 style="font-family: var(--font-heading); color: var(--color-primary-cyan); text-transform: uppercase; margin-bottom: 6px;" class="">Zona de Respiro</h4>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="">Mantenha uma margem mínima equivalente a 50% da altura do símbolo do copo de café em torno do logo em qualquer aplicação.</p>
+          <h4 style="font-family: var(--font-heading); color: var(--color-primary-cyan); text-transform: uppercase; margin-bottom: 6px;" class="" data-i18n="press.brand.c1.title">Zona de Respiro</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="" data-i18n="press.brand.c1.desc">Mantenha uma margem mínima equivalente a 50% da altura do símbolo do copo de café em torno do logo em qualquer aplicação.</p>
         </div>
         <div class="card">
-          <h4 style="font-family: var(--font-heading); color: var(--color-primary-cyan); text-transform: uppercase; margin-bottom: 6px;" class="">Fundos Permitidos</h4>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="">Aplicar prioritariamente sobre fundos escuros (#0A0D12, #141922). Para fundos claros, utilizar a versão monocromática preta.</p>
+          <h4 style="font-family: var(--font-heading); color: var(--color-primary-cyan); text-transform: uppercase; margin-bottom: 6px;" data-i18n="press.brand.c2.title">Fundos Permitidos</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="" data-i18n="press.brand.c2.desc">Aplicar prioritariamente sobre fundos escuros (#0A0D12, #141922). Para fundos claros, utilizar a versão monocromática preta.</p>
         </div>
         <div class="card">
-          <h4 style="font-family: var(--font-heading); color: var(--color-alert-red); text-transform: uppercase; margin-bottom: 6px;" class="">Proibições</h4>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="">Não distorça a proporção das letras, não altere as cores oficiais (#F01A12, #F0B604) e não aplique sombras coloridas que prejudiquem a silhueta.</p>
+          <h4 style="font-family: var(--font-heading); color: var(--color-alert-red); text-transform: uppercase; margin-bottom: 6px;" class="" data-i18n="press.brand.c3.title">Proibições</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-medium);" class="" data-i18n="press.brand.c3.desc">Não distorça a proporção das letras, não altere as cores oficiais (#F01A12, #F0B604) e não aplique sombras coloridas que prejudiquem a silhueta.</p>
         </div>
       </div>
     </section>
@@ -273,9 +285,9 @@
     <!-- REDES SOCIAIS & CANAIS OFICIAIS -->
     <section style="margin: var(--space-7) 0;">
       <div class="section-header">
-        <div class="voice-badge voice-estudio">Presença Digital • Comunidade</div>
-        <h2 class="section-title">Redes Sociais Oficiais</h2>
-        <p class="section-desc">Acompanhe novidades de produção, bastidores, teasers e anúncios da Pingado Studios nos nossos canais oficiais.</p>
+        <div class="voice-badge voice-estudio" data-i18n="press.soc.badge">Presença Digital • Comunidade</div>
+        <h2 class="section-title" data-i18n="press.soc.title">Redes Sociais Oficiais</h2>
+        <p class="section-desc" data-i18n="press.soc.desc">Acompanhe novidades de produção, bastidores, teasers e anúncios da Pingado Studios nos nossos canais oficiais.</p>
       </div>
 
       <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
@@ -287,10 +299,10 @@
               <span class="voice-badge voice-imprensa" style="font-size: 0.72rem; padding: 2px 8px;">Instagram</span>
             </div>
             <h4 style="font-family: var(--font-heading); color: var(--color-text-high); text-transform: uppercase; font-size: 1.15rem; margin-bottom: 4px;">@pingadostudios</h4>
-            <p style="font-size: 0.88rem; color: var(--color-text-medium);">Bastidores, teasers rápidos, fotos da equipe e atualizações do jogo.</p>
+            <p style="font-size: 0.88rem; color: var(--color-text-medium);" data-i18n="press.soc.ig.desc">Bastidores, teasers rápidos, fotos da equipe e atualizações do jogo.</p>
           </div>
           <div style="margin-top: var(--space-4); padding-top: var(--space-2); border-top: 1px solid var(--color-border-metal); display: flex; align-items: center; justify-content: space-between;">
-            <span style="font-size: 0.82rem; color: var(--color-primary-cyan); font-family: var(--font-hud); text-transform: uppercase; letter-spacing: 0.5px;">Acessar Instagram ↗</span>
+            <span style="font-size: 0.82rem; color: var(--color-primary-cyan); font-family: var(--font-hud); text-transform: uppercase; letter-spacing: 0.5px;" data-i18n="press.soc.ig.cta">Acessar Instagram ↗</span>
           </div>
         </a>
 
@@ -302,10 +314,10 @@
               <span class="voice-badge voice-manual" style="font-size: 0.72rem; padding: 2px 8px;">LinkedIn</span>
             </div>
             <h4 style="font-family: var(--font-heading); color: var(--color-text-high); text-transform: uppercase; font-size: 1.15rem; margin-bottom: 4px;">Pingado Studios</h4>
-            <p style="font-size: 0.88rem; color: var(--color-text-medium);">Networking institucional, artigos técnicos, editais culturais e carreira.</p>
+            <p style="font-size: 0.88rem; color: var(--color-text-medium);" data-i18n="press.soc.li.desc">Networking institucional, artigos técnicos, editais culturais e carreira.</p>
           </div>
           <div style="margin-top: var(--space-4); padding-top: var(--space-2); border-top: 1px solid var(--color-border-metal); display: flex; align-items: center; justify-content: space-between;">
-            <span style="font-size: 0.82rem; color: var(--color-primary-cyan); font-family: var(--font-hud); text-transform: uppercase; letter-spacing: 0.5px;">Conectar no LinkedIn ↗</span>
+            <span style="font-size: 0.82rem; color: var(--color-primary-cyan); font-family: var(--font-hud); text-transform: uppercase; letter-spacing: 0.5px;" data-i18n="press.soc.li.cta">Conectar no LinkedIn ↗</span>
           </div>
         </a>
 
@@ -317,10 +329,10 @@
               <span class="voice-badge voice-estudio" style="font-size: 0.72rem; padding: 2px 8px;">X (Twitter)</span>
             </div>
             <h4 style="font-family: var(--font-heading); color: var(--color-text-high); text-transform: uppercase; font-size: 1.15rem; margin-bottom: 4px;">@pingadostudios</h4>
-            <p style="font-size: 0.88rem; color: var(--color-text-medium);">Anúncios em tempo real, devlogs rápidos e contato com a comunidade de games.</p>
+            <p style="font-size: 0.88rem; color: var(--color-text-medium);" data-i18n="press.soc.x.desc">Anúncios em tempo real, devlogs rápidos e contato com a comunidade de games.</p>
           </div>
           <div style="margin-top: var(--space-4); padding-top: var(--space-2); border-top: 1px solid var(--color-border-metal); display: flex; align-items: center; justify-content: space-between;">
-            <span style="font-size: 0.82rem; color: var(--color-primary-cyan); font-family: var(--font-hud); text-transform: uppercase; letter-spacing: 0.5px;">Seguir no X ↗</span>
+            <span style="font-size: 0.82rem; color: var(--color-primary-cyan); font-family: var(--font-hud); text-transform: uppercase; letter-spacing: 0.5px;" data-i18n="press.soc.x.cta">Seguir no X ↗</span>
           </div>
         </a>
 
@@ -332,10 +344,10 @@
               <span class="voice-badge voice-alerta" style="font-size: 0.72rem; padding: 2px 8px;">YouTube</span>
             </div>
             <h4 style="font-family: var(--font-heading); color: var(--color-text-high); text-transform: uppercase; font-size: 1.15rem; margin-bottom: 4px;">PingadoStudios</h4>
-            <p style="font-size: 0.88rem; color: var(--color-text-medium);">Trailers oficiais de Locked Unit, teasers cinematográficos e diários de desenvolvimento.</p>
+            <p style="font-size: 0.88rem; color: var(--color-text-medium);" data-i18n="press.soc.yt.desc">Trailers oficiais de Locked Unit, teasers cinematográficos e diários de desenvolvimento.</p>
           </div>
           <div style="margin-top: var(--space-4); padding-top: var(--space-2); border-top: 1px solid var(--color-border-metal); display: flex; align-items: center; justify-content: space-between;">
-            <span style="font-size: 0.82rem; color: var(--color-primary-cyan); font-family: var(--font-hud); text-transform: uppercase; letter-spacing: 0.5px;">Inscrever-se no Canal ↗</span>
+            <span style="font-size: 0.82rem; color: var(--color-primary-cyan); font-family: var(--font-hud); text-transform: uppercase; letter-spacing: 0.5px;" data-i18n="press.soc.yt.cta">Inscrever-se no Canal ↗</span>
           </div>
         </a>
       </div>
@@ -344,27 +356,31 @@
     <!-- EQUIPE & CONTATO -->
     <section style="margin: var(--space-7) 0;" class="">
       <div class="section-header">
-        <div class="voice-badge voice-estudio">Créditos de Criação</div>
-        <h2 class="section-title">Equipe do Projeto</h2>
-        <p class="section-desc">Contatos diretos das desenvolvedoras responsáveis.</p>
+        <div class="voice-badge voice-estudio" data-i18n="press.team.badge">Créditos de Criação</div>
+        <h2 class="section-title" data-i18n="press.team.title">Equipe do Projeto</h2>
+        <p class="section-desc" data-i18n="press.team.desc">Contatos diretos das desenvolvedoras responsáveis.</p>
       </div>
 
       <div class="cards-grid">
         <div class="card">
           <h3 class="card-title">Larissa Kimie Ito Vieira Cassiano</h3>
-          <p style="font-size: 0.88rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: 8px;" class="">
+          <p style="font-size: 0.88rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: 8px;" class="" data-i18n="press.team.l.role">
             Game Designer Líder • UI/UX Designer • Programadora de Sistemas
           </p>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium); margin-bottom: 8px;" class="">Responsável pela concepção mecânica, game designer, dublagem, modelagem 3D, tech art, texturas, arquitetura do Design System, produção, implementação de acessibilidade e programação da Fase 1 e 2.</p>
+          <p style="font-size: 0.9rem; color: var(--color-text-medium); margin-bottom: 8px;" class="" data-i18n="press.team.l.desc">
+            Responsável pela concepção mecânica, arquitetura do Design System, implementação de acessibilidade e programação da Fase 1 e 2.
+          </p>
           <p style="font-size: 0.85rem; color: var(--color-primary-cyan); font-family: var(--font-code);" class="">Larissa_kimie@hotmail.com</p>
         </div>
 
         <div class="card">
           <h3 class="card-title">Helen Rayssa Santos Alves</h3>
-          <p style="font-size: 0.88rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: 8px;" class="">
+          <p style="font-size: 0.88rem; color: var(--color-hazard-yellow); font-family: var(--font-hud); text-transform: uppercase; margin-bottom: 8px;" data-i18n="press.team.h.role">
             Technical Artist • Modeladora 3D • Programadora da Inteligência Artificial
           </p>
-          <p style="font-size: 0.9rem; color: var(--color-text-medium); margin-bottom: 8px;" class="">Responsável pela modelagem e texturização dos props 3D, designer UI/UX e pela lógica de ronda do Augustinho.</p>
+          <p style="font-size: 0.9rem; color: var(--color-text-medium); margin-bottom: 8px;" class="" data-i18n="press.team.h.desc">
+            Responsável pela modelagem e texturização dos containers e props 3D, iluminação do pátio e pela lógica de ronda do segurança Augustinho.
+          </p>
           <p style="font-size: 0.85rem; color: var(--color-primary-cyan); font-family: var(--font-code);" class="">helenrayssaalves@gmail.com</p>
         </div>
       </div>
@@ -375,23 +391,24 @@
   <!-- RODAPÉ -->
   <footer class="site-footer">
     <div class="footer-container">
-      <div class="">
-        <p style="color: var(--color-text-high); font-weight: 600;" class="">Pingado Studios © 2026 — Locked Unit</p>
-        <p style="font-size: 0.8rem; margin-top: 4px;" class="">Centro Universitário Senac Santo Amaro • Bacharelado em Jogos Digitais</p>
-        <p style="font-size: 0.8rem; color: var(--color-text-muted);" class=""></p>
+      <div>
+        <p style="color: var(--color-text-high); font-weight: 600;" data-i18n="footer.copy2026">Pingado Studios © 2026 — Locked Unit</p>
+        <p style="font-size: 0.8rem; margin-top: 4px;" data-i18n="footer.university">Centro Universitário Senac Santo Amaro • Bacharelado em Jogos Digitais</p>
+        <p style="font-size: 0.8rem; color: var(--color-text-muted);" data-i18n="footer.advisingPress">Orientação: Profª. Beatriz Blanco (Design de Interface) &amp; Profª. Eliana Hdib</p>
       </div>
 
       <ul class="footer-links">
-        <li><a href="index.html">Início</a></li>
-        <li><a href="locked-unit.html">O Jogo</a></li>
-        <li><a href="design-system.html" class="">Design System</a></li>
-        <li><a href="press-kit.html">Press Kit</a></li>
-        <li class=""><a href="sobre.html">Sobre</a></li>
-        <li class=""><a href="admin/" class="">Admin CMS</a></li>
+        <li><a href="index.html" data-i18n="nav.home">Início</a></li>
+        <li><a href="locked-unit.html" data-i18n="nav.game">O Jogo</a></li>
+        <li><a href="design-system.html" data-i18n="nav.ds">Design System</a></li>
+        <li><a href="press-kit.html" data-i18n="nav.press">Press Kit</a></li>
+        <li><a href="sobre.html" data-i18n="nav.about">Sobre</a></li>
+        <li><a href="admin/">Admin CMS</a></li>
       </ul>
     </div>
   </footer>
 
+  <script src="assets/js/i18n.js"></script>
   <script src="assets/js/app.js"></script>
 
 </body></html>

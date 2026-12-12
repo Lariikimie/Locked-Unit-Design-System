@@ -673,9 +673,19 @@ function getCleanDocumentHtml(doc) {
     }
   });
 
-  // Remove estilos e classes do builder
+  // Remove estilos, modais de runtime e classes do builder
   const injectedStyle = clone.querySelector('#builder-injected-style');
   if (injectedStyle) injectedStyle.remove();
+
+  const langGate = clone.querySelector('#lang-gate-overlay');
+  if (langGate) langGate.remove();
+
+  const toastNotice = clone.querySelector('.toast-notice');
+  if (toastNotice) toastNotice.remove();
+
+  if (clone.querySelector('body')) {
+    clone.querySelector('body').classList.remove('lang-gate-open');
+  }
 
   clone.querySelectorAll('.builder-hover-target').forEach(el => el.classList.remove('builder-hover-target'));
   clone.querySelectorAll('.builder-selected-target').forEach(el => el.classList.remove('builder-selected-target'));
